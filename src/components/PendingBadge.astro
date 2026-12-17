@@ -1,0 +1,5 @@
+---
+import { site } from '../lib/content';
+const { label = site.pendingBadge } = Astro.props;
+---
+<span class="badge-pending">{label}</span>

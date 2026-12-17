@@ -1,0 +1,34 @@
+{
+  "id": "wguard",
+  "name": "Wguard",
+  "kind": "interior",
+  "summary": "ロックウール芯材の高断熱・高機能内装パネル。",
+  "image": "images/placeholders/panel.svg",
+  "features": [
+    "省エネ",
+    "安心（遮音 約28dB）",
+    "高効率",
+    "信頼"
+  ],
+  "specs": [
+    {
+      "label": "厚さ",
+      "value": "100mm / 125mm（125mmは強度仕様あり）"
+    },
+    {
+      "label": "働き幅",
+      "value": "1000mm"
+    }
+  ],
+  "certifications": [
+    "FP060NP-0204",
+    "FP060NP-0204-1",
+    "FP060NP-0409"
+  ],
+  "order": {
+    "leadTime": "色決定後 約1〜1.5か月",
+    "note": "受注生産"
+  },
+  "pdf": null,
+  "pending": true
+}

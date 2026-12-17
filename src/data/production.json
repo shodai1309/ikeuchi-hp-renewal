@@ -1,0 +1,25 @@
+{
+  "pending": true,
+  "placeholderText": "生産体制の詳細は準備中です",
+  "statements": [
+    {
+      "id": "overseas",
+      "text": null,
+      "legacyText": "池内商店と海外メーカーが協力し、こだわりぬいて生み出した高機能パネル",
+      "pending": true
+    },
+    {
+      "id": "capacity",
+      "text": null,
+      "legacyText": "国内の2拠点で、1年間に約35万㎡の生産が可能",
+      "pending": true
+    },
+    {
+      "id": "fukushima",
+      "text": "福島工場（富岡町）",
+      "pending": false,
+      "detail": null,
+      "detailPending": true
+    }
+  ]
+}

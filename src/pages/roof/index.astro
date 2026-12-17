@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+import Img from '../../components/Img.astro';
+import { roof } from '../../lib/content';
+---
+<BaseLayout title="屋根・瓦・板金" crumbs={[{ label: '屋根・瓦・板金' }]}>
+  <PageHero title={`屋根・瓦・板金｜${roof.headline}`} lead={roof.lead} />
+  <section class="section"><div class="wrap grid gap-6 md:grid-cols-2">
+    {roof.sections.map((s) => (
+      <article class="card"><Img src={s.image} alt={`${s.title} 仮画像`} class="w-full h-auto mb-3" /><h2 class="text-2xl font-extrabold">{s.title}</h2><p>{s.body}</p></article>
+    ))}
+  </div></section>
+  <CTASection />
+</BaseLayout>

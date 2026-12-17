@@ -1,0 +1,24 @@
+{
+  "headline": "ドイツのプレミアム家電ブランド ミーレ",
+  "summary": "株式会社池内商店はミーレの販売1次代理店として、食器洗い機、調理機器、ランドリー機器を販売しています。",
+  "audience": "西宮支店（法人向け商品販売のみ）",
+  "tel": "0798-56-9662",
+  "instagram": "https://www.instagram.com/miele_ikeuchi/",
+  "image": "images/placeholders/miele.svg",
+  "categories": [
+    {
+      "id": "dishwashers",
+      "name": "食器洗い機"
+    },
+    {
+      "id": "laundry",
+      "name": "ランドリー機器"
+    },
+    {
+      "id": "ovens",
+      "name": "調理機器"
+    }
+  ],
+  "products": [],
+  "showProductList": false
+}

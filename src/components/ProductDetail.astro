@@ -1,0 +1,31 @@
+---
+import PageHero from './PageHero.astro';
+import Img from './Img.astro';
+import PendingBadge from './PendingBadge.astro';
+import CTASection from './CTASection.astro';
+import { withBase } from '../lib/url';
+import type { Product } from '../lib/content';
+interface Props { product: Product }
+const { product: p } = Astro.props;
+---
+<PageHero title={p.name} lead={p.summary} />
+<section class="section"><div class="wrap grid gap-8 md:grid-cols-2">
+  <Img src={p.image} alt={`${p.name} 仮画像`} class="w-full h-auto border-2 border-navy" />
+  <div>
+    <h2 class="h2">特徴</h2>
+    <ul class="list-disc pl-6 space-y-1 font-bold">{p.features.map((f) => <li>{f}</li>)}</ul>
+  </div>
+</div></section>
+<section class="section bg-tint"><div class="wrap">
+  <h2 class="h2">製品仕様{p.pending && <PendingBadge />}</h2>
+  <table class="tbl bg-white"><tbody>
+    {p.specs.map((s) => <tr><th scope="row">{s.label}</th><td>{s.value ?? <PendingBadge />}</td></tr>)}
+    <tr><th scope="row">認定</th><td>{p.certifications.length ? p.certifications.join('、') : '—'}{p.pending && <PendingBadge />}</td></tr>
+    <tr><th scope="row">発注・納期</th><td>{p.order.note}／納期 {p.order.leadTime}</td></tr>
+  </tbody></table>
+  <p class="mt-4">
+    {p.pdf ? <a class="btn btn-primary" href={withBase(p.pdf)} download>詳細PDFをダウンロード</a>
+      : <span class="font-bold">詳細PDF：準備中</span>}
+  </p>
+</div></section>
+<CTASection />

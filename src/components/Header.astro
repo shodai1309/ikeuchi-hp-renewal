@@ -1,0 +1,27 @@
+---
+import { site, navigation, company } from '../lib/content';
+import { withBase } from '../lib/url';
+const tel = company.offices[0].tel!;
+---
+<header class="on-navy sticky top-0 z-40 border-b-2 border-white">
+  <div class="wrap flex items-center justify-between gap-3 py-2">
+    <a href={withBase('')} class="text-xl font-extrabold no-underline tracking-wide">{site.logoText}</a>
+    <nav aria-label="グローバルナビ" class="hidden lg:flex items-center gap-5 font-bold">
+      {navigation.global.map((n) => <a href={withBase(n.href)} class="no-underline hover:underline">{n.label}</a>)}
+    </nav>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href={`tel:${tel}`} class="font-extrabold no-underline">TEL {tel}</a>
+      <a href={withBase('contact/')} class="btn btn-light !py-1.5">お問い合わせ</a>
+    </div>
+    <details class="lg:hidden relative">
+      <summary class="cursor-pointer list-none border-2 border-white px-3 py-1.5 font-bold rounded">メニュー</summary>
+      <div class="absolute right-0 mt-2 w-72 max-w-[90vw] bg-navy border-2 border-white p-4 rounded">
+        <ul class="space-y-1 font-bold">
+          {navigation.global.map((n) => <li><a href={withBase(n.href)} class="block py-2 no-underline">{n.label}</a></li>)}
+          {navigation.cta.map((n) => <li><a href={withBase(n.href)} class="block py-2 no-underline border-t border-white">{n.label}</a></li>)}
+          <li><a href={`tel:${tel}`} class="block py-2 no-underline border-t border-white">TEL {tel}</a></li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</header>

@@ -1,0 +1,24 @@
+{
+  "id": "roof-panel",
+  "name": "ROOF PANEL",
+  "kind": "exterior",
+  "summary": "屋根用の金属断熱パネル。",
+  "image": "images/placeholders/panel.svg",
+  "features": [
+    "屋根材",
+    "高断熱"
+  ],
+  "specs": [
+    {
+      "label": "仕様",
+      "value": null
+    }
+  ],
+  "certifications": [],
+  "order": {
+    "leadTime": "色決定後 約1〜1.5か月",
+    "note": "受注生産"
+  },
+  "pdf": null,
+  "pending": true
+}

@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+import Img from '../../components/Img.astro';
+import PendingBadge from '../../components/PendingBadge.astro';
+import { works } from '../../lib/content';
+const cats = ['すべて', ...new Set(works.items.map((w) => w.category))];
+---
+<BaseLayout title="施工実績" crumbs={[{ label: '施工実績' }]}>
+  <PageHero title="施工実績" lead="Wguard・内装・外装・瓦工事" />
+  <section class="section"><div class="wrap">
+    {works.sample && <p class="mb-4 font-bold">掲載内容はサンプルです<PendingBadge /></p>}
+    <div class="flex flex-wrap gap-2 mb-6" role="group" aria-label="種別で絞り込み">
+      {cats.map((c, i) => <button type="button" data-filter={c} aria-pressed={i === 0 ? 'true' : 'false'} class="btn btn-outline">{c}</button>)}
+    </div>
+    <ul class="grid-auto">
+      {works.items.map((w) => (
+        <li class="card" data-cat={w.category}>
+          <Img src={w.image} alt="施工写真 仮画像" class="w-full h-auto mb-2" />
+          <p class="font-bold">{w.category}</p><p class="text-lg font-extrabold">{w.name}</p><p>{w.area}　{w.year}年</p>
+        </li>
+      ))}
+    </ul>
+  </div></section>
+  <CTASection />
+  <script>
+    const btns = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+    const items = document.querySelectorAll<HTMLElement>('[data-cat]');
+    btns.forEach((b) => b.addEventListener('click', () => {
+      const f = b.dataset.filter;
+      btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      items.forEach((i) => { i.hidden = f !== 'すべて' && i.dataset.cat !== f; });
+    }));
+  </script>
+</BaseLayout>

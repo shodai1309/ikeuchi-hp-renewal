@@ -1,0 +1,47 @@
+{
+  "steps": [
+    {
+      "title": "提案",
+      "body": "ご要望をうかがい、最適な仕様をご提案します。"
+    },
+    {
+      "title": "契約",
+      "body": "お見積り・ご契約。"
+    },
+    {
+      "title": "施工図承認",
+      "body": "施工図をご確認いただき承認。"
+    },
+    {
+      "title": "パネル製作",
+      "body": "受注生産。色決定後 約1〜1.5か月。"
+    },
+    {
+      "title": "施工",
+      "body": "専用設備で安全・高効率に施工。"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "ks-robot",
+      "name": "K's ROBOT",
+      "image": "images/placeholders/robot.svg",
+      "models": [
+        "Ks-600",
+        "Ks-1000"
+      ],
+      "body": "パネル施工を支援する専用ロボット。",
+      "specsPending": true
+    },
+    {
+      "id": "vacuum-lift",
+      "name": "バキュームリフト",
+      "image": "images/placeholders/robot.svg",
+      "models": [
+        "RM200C-8-G20"
+      ],
+      "body": "パネルを吸着して持ち上げ、少人数で安全に施工。",
+      "specsPending": true
+    }
+  ]
+}

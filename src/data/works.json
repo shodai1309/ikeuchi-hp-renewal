@@ -1,0 +1,37 @@
+{
+  "sample": true,
+  "items": [
+    {
+      "id": "w1",
+      "category": "Wguard",
+      "name": "（サンプル）食品工場 内装",
+      "area": "兵庫県",
+      "year": "2018",
+      "image": "images/placeholders/works.svg"
+    },
+    {
+      "id": "w2",
+      "category": "内装",
+      "name": "（サンプル）物流倉庫 冷蔵室",
+      "area": "大阪府",
+      "year": "2017",
+      "image": "images/placeholders/works.svg"
+    },
+    {
+      "id": "w3",
+      "category": "外装",
+      "name": "（サンプル）事務所棟 外壁",
+      "area": "東京都",
+      "year": "2016",
+      "image": "images/placeholders/works.svg"
+    },
+    {
+      "id": "w4",
+      "category": "瓦工事",
+      "name": "（サンプル）寺院 瓦葺き替え",
+      "area": "兵庫県",
+      "year": "2012",
+      "image": "images/placeholders/works.svg"
+    }
+  ]
+}

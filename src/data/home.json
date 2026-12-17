@@ -1,0 +1,15 @@
+{
+  "hero": {
+    "eyebrow": "e-Panel / Wguard",
+    "copy": "パネル工法革命",
+    "copyPending": true,
+    "lead": "高断熱・高気密の金属断熱パネルと、ロボット施工。",
+    "image": "images/placeholders/hero.svg",
+    "cta": [
+      { "label": "製品を見る", "href": "panel/" },
+      { "label": "図面・カタログDL", "href": "downloads/" }
+    ]
+  },
+  "recruitLead": "明治28年創業。ものづくりの現場で働く仲間を募集します。",
+  "roofLead": "ないものは作る。池内商店の原点です。"
+}

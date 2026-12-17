@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import Faq from '../../components/Faq.astro';
+import Img from '../../components/Img.astro';
+import PendingBadge from '../../components/PendingBadge.astro';
+import { recruit } from '../../lib/content';
+import { withBase } from '../../lib/url';
+---
+<BaseLayout title="採用情報" crumbs={[{ label: '採用情報' }]}>
+  <PageHero title={recruit.hero.title} lead={recruit.hero.lead} />
+  <section class="section"><div class="wrap">
+    <Img src={recruit.hero.image} alt="採用 仮画像" class="w-full h-auto max-w-3xl border-2 border-navy" />
+    <h2 class="h2 mt-10">{recruit.message.title}{recruit.message.pending && <PendingBadge label="原稿待ち" />}</h2>
+    <p>{recruit.message.body}</p>
+
+    <h2 class="h2 mt-10">池内商店で働く魅力</h2>
+    <ul class="grid-auto">{recruit.attractions.map((a) => <li class="card"><p class="text-xl font-extrabold">{a.title}</p><p>{a.body}</p></li>)}</ul>
+
+    <h2 class="h2 mt-10">仕事紹介<PendingBadge label="職種要確認" /></h2>
+    <ul class="grid-auto">{recruit.jobs.map((j) => <li class="card font-extrabold">{j.title}</li>)}</ul>
+
+    <h2 class="h2 mt-10">数字で見る池内商店</h2>
+    <ul class="grid-auto">{recruit.numbers.map((n) => (
+      <li class="card"><p class="font-bold">{n.label}</p><p class="text-2xl font-extrabold">{n.value ?? <PendingBadge />}</p></li>
+    ))}</ul>
+
+    <h2 class="h2 mt-10">募集要項<PendingBadge label="内容要提供" /></h2>
+    <table class="tbl"><tbody>{recruit.requirements.map((r) => <tr><th scope="row">{r.label}</th><td>{r.value ?? <PendingBadge />}</td></tr>)}</tbody></table>
+
+    <h2 class="h2 mt-10">採用FAQ</h2>
+    <Faq items={recruit.faq} />
+
+    <p class="mt-10 text-center"><a class="btn btn-primary" href={withBase('contact/')}>エントリー（お問い合わせへ）</a></p>
+  </div></section>
+</BaseLayout>

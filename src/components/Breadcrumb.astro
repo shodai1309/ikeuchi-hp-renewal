@@ -1,0 +1,18 @@
+---
+import { withBase } from '../lib/url';
+interface Crumb { label: string; href?: string }
+interface Props { crumbs?: Crumb[] }
+const { crumbs = [] } = Astro.props;
+const all: Crumb[] = [{ label: 'ホーム', href: '' }, ...crumbs];
+---
+{crumbs.length > 0 && (
+<nav aria-label="パンくずリスト" class="bg-tint border-b-2 border-navy">
+  <ol class="wrap flex flex-wrap py-2 text-sm font-bold">
+    {all.map((c, i) => (
+      <li class="flex">
+        {i > 0 && <span aria-hidden="true" class="px-2">›</span>}
+        {c.href !== undefined && i < all.length - 1 ? <a href={withBase(c.href)}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>)}

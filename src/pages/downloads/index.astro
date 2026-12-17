@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+import { downloads } from '../../lib/content';
+import { withBase } from '../../lib/url';
+---
+<BaseLayout title="図面・カタログDL" crumbs={[{ label: '図面・カタログDL' }]}>
+  <PageHero title="図面・カタログDL" lead={downloads.note} />
+  <section class="section"><div class="wrap">
+    <ul class="space-y-3">
+      {downloads.items.map((d) => (
+        <li class="card flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p class="text-lg font-extrabold">{d.title}</p>
+            <p>{d.format}{d.size ? `／${d.size}` : ''}{d.updated ? `／更新 ${d.updated}` : ''}</p>
+          </div>
+          {d.ready && d.file
+            ? <a class="btn btn-primary" href={withBase(d.file)} download>ダウンロード</a>
+            : <span class="btn btn-outline" aria-disabled="true">準備中</span>}
+        </li>
+      ))}
+    </ul>
+  </div></section>
+  <CTASection />
+</BaseLayout>

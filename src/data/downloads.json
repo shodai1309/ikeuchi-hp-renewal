@@ -1,0 +1,50 @@
+{
+  "note": "フォーム入力なしですぐにダウンロードできます。",
+  "items": [
+    {
+      "id": "d1",
+      "title": "Wguard パンフレット",
+      "file": null,
+      "format": "PDF",
+      "size": null,
+      "updated": null,
+      "ready": false
+    },
+    {
+      "id": "d2",
+      "title": "Wguard t100 基準図",
+      "file": null,
+      "format": "PDF",
+      "size": null,
+      "updated": null,
+      "ready": false
+    },
+    {
+      "id": "d3",
+      "title": "Wguard t125 基準図",
+      "file": null,
+      "format": "PDF",
+      "size": null,
+      "updated": null,
+      "ready": false
+    },
+    {
+      "id": "d4",
+      "title": "Wguard 125mm 強度仕様",
+      "file": null,
+      "format": "PDF",
+      "size": null,
+      "updated": null,
+      "ready": false
+    },
+    {
+      "id": "d5",
+      "title": "各パネル 詳細資料",
+      "file": null,
+      "format": "PDF",
+      "size": null,
+      "updated": null,
+      "ready": false
+    }
+  ]
+}

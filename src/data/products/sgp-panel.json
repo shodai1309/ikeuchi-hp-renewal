@@ -1,0 +1,27 @@
+{
+  "id": "sgp-panel",
+  "name": "SGP PANEL",
+  "kind": "interior",
+  "summary": "表面鋼板化粧パネル。",
+  "image": "images/placeholders/panel.svg",
+  "features": [
+    "表面鋼板仕上げ",
+    "意匠性"
+  ],
+  "specs": [
+    {
+      "label": "仕様",
+      "value": null
+    }
+  ],
+  "certifications": [
+    "NM-2784",
+    "NM-2785"
+  ],
+  "order": {
+    "leadTime": "色決定後 約1〜1.5か月",
+    "note": "受注生産"
+  },
+  "pdf": null,
+  "pending": true
+}

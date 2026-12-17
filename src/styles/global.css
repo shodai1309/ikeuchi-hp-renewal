@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b1220;
+  --color-navy: #0b1b3a;
+  --color-navy-2: #12295a;
+  --color-accent: #0a4fc4;
+  --color-paper: #ffffff;
+  --color-tint: #eaf0fa;
+  --color-line: #9fb2d3;
+  --color-badge: #ffd23f;
+  --font-sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, system-ui, sans-serif;
+}
+
+html { color: var(--color-ink); background: var(--color-paper); scroll-behavior: smooth; }
+body { font-family: var(--font-sans); line-height: 1.8; font-size: 1rem; }
+a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--color-badge); outline-offset: 2px; box-shadow: 0 0 0 5px var(--color-navy);
+}
+.on-navy { background: var(--color-navy); color: #fff; }
+.on-navy a { color: #fff; }
+.wrap { max-width: 72rem; margin-inline: auto; padding-inline: 1rem; }
+.section { padding-block: 3rem; }
+@media (min-width: 768px) { .section { padding-block: 4.5rem; } }
+.h2 { font-size: 1.6rem; font-weight: 800; line-height: 1.35; margin-bottom: 1.25rem; border-left: 6px solid var(--color-accent); padding-left: .75rem; }
+.on-navy .h2 { border-left-color: #fff; }
+.btn { display: inline-block; padding: .75rem 1.5rem; font-weight: 700; text-decoration: none; border-radius: .25rem; border: 2px solid var(--color-navy); }
+.btn-outline[aria-pressed="true"], .btn-primary { background: var(--color-navy); color: #fff !important; }
+.btn-light { background: #fff; color: var(--color-navy) !important; border-color: #fff; }
+.btn-outline { background: #fff; color: var(--color-navy) !important; }
+.card { border: 2px solid var(--color-navy); border-radius: .5rem; padding: 1.25rem; background: #fff; color: var(--color-ink); }
+.badge-pending { display: inline-block; background: var(--color-badge); color: var(--color-ink); border: 2px solid var(--color-ink); font-size: .75rem; font-weight: 800; padding: 0 .5rem; border-radius: 999px; line-height: 1.6; vertical-align: middle; margin-left: .35rem; }
+table.tbl { width: 100%; border-collapse: collapse; }
+table.tbl th, table.tbl td { border: 1px solid var(--color-navy); padding: .6rem .75rem; text-align: left; vertical-align: top; }
+table.tbl th { background: var(--color-tint); width: 8rem; font-weight: 800; }
+.grid-auto { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.prose-ik p + p { margin-top: 1rem; }
+button:disabled, .btn[aria-disabled="true"] { color: #0b1220 !important; opacity: 1; cursor: not-allowed; border-style: dashed; }

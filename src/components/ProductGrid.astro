@@ -1,0 +1,18 @@
+---
+import { withBase } from '../lib/url';
+import Img from './Img.astro';
+import type { Product } from '../lib/content';
+interface Props { items: Product[] }
+const { items } = Astro.props;
+---
+<ul class="grid-auto">
+  {items.map((p) => (
+    <li>
+      <a href={withBase(`panel/${p.id}/`)} class="card block h-full no-underline hover:bg-tint" style="color:#0b1220">
+        <Img src={p.image} alt={`${p.name} 仮画像`} class="w-full h-auto mb-3 border border-navy" />
+        <span class="block text-xl font-extrabold">{p.name}</span>
+        <span class="block">{p.summary}</span>
+      </a>
+    </li>
+  ))}
+</ul>

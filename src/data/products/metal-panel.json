@@ -1,0 +1,26 @@
+{
+  "id": "metal-panel",
+  "name": "METAL PANEL",
+  "kind": "exterior",
+  "summary": "外壁用の金属断熱パネル。",
+  "image": "images/placeholders/panel.svg",
+  "features": [
+    "外壁材",
+    "高断熱"
+  ],
+  "specs": [
+    {
+      "label": "仕様",
+      "value": null
+    }
+  ],
+  "certifications": [
+    "FR030RF-0840（30分耐火）"
+  ],
+  "order": {
+    "leadTime": "色決定後 約1〜1.5か月",
+    "note": "受注生産"
+  },
+  "pdf": null,
+  "pending": true
+}

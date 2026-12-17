@@ -1,0 +1,103 @@
+{
+  "global": [
+    {
+      "label": "断熱パネル",
+      "href": "panel/"
+    },
+    {
+      "label": "施工実績",
+      "href": "works/"
+    },
+    {
+      "label": "屋根・瓦",
+      "href": "roof/"
+    },
+    {
+      "label": "ミーレ",
+      "href": "miele/"
+    },
+    {
+      "label": "会社概要",
+      "href": "company/"
+    },
+    {
+      "label": "採用",
+      "href": "recruit/"
+    }
+  ],
+  "cta": [
+    {
+      "label": "図面・カタログDL",
+      "href": "downloads/"
+    },
+    {
+      "label": "お問い合わせ",
+      "href": "contact/"
+    }
+  ],
+  "footer": [
+    {
+      "title": "断熱パネル",
+      "links": [
+        {
+          "label": "e-Panel",
+          "href": "panel/"
+        },
+        {
+          "label": "Wguard",
+          "href": "panel/wguard/"
+        },
+        {
+          "label": "施工までの流れ",
+          "href": "panel/flow/"
+        },
+        {
+          "label": "図面・カタログ",
+          "href": "downloads/"
+        }
+      ]
+    },
+    {
+      "title": "事業",
+      "links": [
+        {
+          "label": "施工実績",
+          "href": "works/"
+        },
+        {
+          "label": "屋根・瓦・板金",
+          "href": "roof/"
+        },
+        {
+          "label": "ミーレ",
+          "href": "miele/"
+        }
+      ]
+    },
+    {
+      "title": "会社情報",
+      "links": [
+        {
+          "label": "会社概要",
+          "href": "company/"
+        },
+        {
+          "label": "採用情報",
+          "href": "recruit/"
+        },
+        {
+          "label": "お知らせ",
+          "href": "news/"
+        },
+        {
+          "label": "お問い合わせ",
+          "href": "contact/"
+        },
+        {
+          "label": "プライバシーポリシー",
+          "href": "privacy/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { news } from '../../lib/content';
+---
+<BaseLayout title="お知らせ" crumbs={[{ label: 'お知らせ' }]}>
+  <PageHero title="お知らせ" />
+  <section class="section"><div class="wrap">
+    <ul class="space-y-3">{news.items.map((n) => <li class="card"><time class="font-bold">{n.date}</time><p class="text-lg font-extrabold">{n.title}</p><p>{n.body}</p></li>)}</ul>
+  </div></section>
+</BaseLayout>

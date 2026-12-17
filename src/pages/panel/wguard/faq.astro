@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHero from '../../../components/PageHero.astro';
+import Faq from '../../../components/Faq.astro';
+import CTASection from '../../../components/CTASection.astro';
+import { wguardFaq } from '../../../lib/content';
+---
+<BaseLayout title="Wguard Q&A" crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: 'Wguard', href: 'panel/wguard/' }, { label: 'Q&A' }]}>
+  <PageHero title="Wguard Q&A" lead="よくあるご質問" />
+  <section class="section"><div class="wrap"><Faq items={wguardFaq.items} /></div></section>
+  <CTASection />
+</BaseLayout>

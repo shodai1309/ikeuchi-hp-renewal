@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import PendingBadge from '../../components/PendingBadge.astro';
+import { company } from '../../lib/content';
+const items = [
+  ['個人情報の取得', 'お問い合わせ・資料請求・採用エントリー時に、氏名・連絡先等をご入力いただきます。'],
+  ['利用目的', 'ご連絡・資料送付・採用選考・サービス向上のために利用します。'],
+  ['第三者提供', '法令に基づく場合を除き、本人の同意なく第三者に提供しません。'],
+  ['アクセス解析', '公開時にアクセス解析（GA4）を導入する予定です。内容は公開前に確定します。'],
+];
+---
+<BaseLayout title="プライバシーポリシー" crumbs={[{ label: 'プライバシーポリシー' }]}>
+  <PageHero title="プライバシーポリシー" />
+  <section class="section"><div class="wrap max-w-3xl">
+    <p class="mb-6">{company.name}の個人情報の取扱い方針です。<PendingBadge label="本文は公開前に確定" /></p>
+    {items.map(([t, b]) => <section class="mb-6"><h2 class="text-xl font-extrabold">{t}</h2><p>{b}</p></section>)}
+  </div></section>
+</BaseLayout>

@@ -1,0 +1,91 @@
+{
+  "pending": true,
+  "hero": {
+    "title": "明治28年から続く、ものづくりの現場へ",
+    "lead": "屋根・瓦から最先端のパネル工法まで。",
+    "image": "images/placeholders/recruit.svg"
+  },
+  "message": {
+    "title": "代表メッセージ",
+    "body": "原稿提供後に差し替えます。",
+    "pending": true
+  },
+  "attractions": [
+    {
+      "title": "明治28年創業",
+      "body": "長く続く歴史と信頼。"
+    },
+    {
+      "title": "全国の現場",
+      "body": "全国の工場・倉庫・施設に携わります。"
+    },
+    {
+      "title": "ロボット施工",
+      "body": "K's ROBOTなど先進設備を活用。"
+    },
+    {
+      "title": "福島工場",
+      "body": "生産拠点を持つ強み。"
+    }
+  ],
+  "jobs": [
+    {
+      "title": "施工管理"
+    },
+    {
+      "title": "パネル施工"
+    },
+    {
+      "title": "営業"
+    },
+    {
+      "title": "屋根・瓦・板金"
+    }
+  ],
+  "numbers": [
+    {
+      "label": "創業",
+      "value": "明治28年"
+    },
+    {
+      "label": "拠点数",
+      "value": "4拠点"
+    },
+    {
+      "label": "従業員数",
+      "value": null
+    }
+  ],
+  "requirements": [
+    {
+      "label": "職種",
+      "value": null
+    },
+    {
+      "label": "雇用形態",
+      "value": null
+    },
+    {
+      "label": "勤務地",
+      "value": null
+    },
+    {
+      "label": "給与",
+      "value": null
+    },
+    {
+      "label": "待遇",
+      "value": null
+    }
+  ],
+  "faq": [
+    {
+      "q": "未経験でも応募できますか？",
+      "a": "内容は確認後に差し替えます。"
+    },
+    {
+      "q": "選考の流れを教えてください。",
+      "a": "内容は確認後に差し替えます。"
+    }
+  ]
+}

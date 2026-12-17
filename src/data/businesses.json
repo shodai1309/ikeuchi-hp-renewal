@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "panel",
+      "icon": "panel",
+      "title": "断熱パネル",
+      "subtitle": "e-Panel",
+      "line": "Wguardなど金属断熱パネル",
+      "href": "panel/"
+    },
+    {
+      "id": "roof",
+      "icon": "roof",
+      "title": "屋根・瓦・板金",
+      "subtitle": "原点の事業",
+      "line": "ないものは作る",
+      "href": "roof/"
+    },
+    {
+      "id": "miele",
+      "icon": "miele",
+      "title": "ミーレ",
+      "subtitle": "販売1次代理店",
+      "line": "ドイツ製プレミアム家電",
+      "href": "miele/"
+    }
+  ]
+}

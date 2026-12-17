@@ -1,0 +1,27 @@
+{
+  "id": "wall-panel",
+  "name": "WALL PANEL",
+  "kind": "interior",
+  "summary": "高断熱の内装壁パネル。",
+  "image": "images/placeholders/panel.svg",
+  "features": [
+    "高断熱",
+    "高気密"
+  ],
+  "specs": [
+    {
+      "label": "仕様",
+      "value": null
+    }
+  ],
+  "certifications": [
+    "NM-3065",
+    "NM-3495"
+  ],
+  "order": {
+    "leadTime": "色決定後 約1〜1.5か月",
+    "note": "受注生産"
+  },
+  "pdf": null,
+  "pending": true
+}

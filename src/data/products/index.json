@@ -1,0 +1,13 @@
+{
+  "interior": [
+    "wguard",
+    "wall-panel",
+    "sgp-panel"
+  ],
+  "exterior": [
+    "metal-panel",
+    "mosaic-panel",
+    "p-metal-panel",
+    "roof-panel"
+  ]
+}

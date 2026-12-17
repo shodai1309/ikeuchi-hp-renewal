@@ -1,0 +1,25 @@
+---
+import { site, navigation, company } from '../lib/content';
+import { withBase } from '../lib/url';
+const hq = company.offices[0];
+---
+<footer class="on-navy">
+  <div class="wrap py-10 grid gap-8 md:grid-cols-4">
+    <div>
+      <p class="text-xl font-extrabold">{company.name}</p>
+      <p class="mt-2">〒{hq.zip}<br />{hq.address}<br />TEL <a href={`tel:${hq.tel}`}>{hq.tel}</a></p>
+    </div>
+    {navigation.footer.map((g) => (
+      <div>
+        <p class="font-extrabold mb-2 border-b border-white pb-1">{g.title}</p>
+        <ul class="space-y-1">{g.links.map((l) => <li><a href={withBase(l.href)}>{l.label}</a></li>)}</ul>
+      </div>
+    ))}
+  </div>
+  <div class="border-t border-white">
+    <div class="wrap py-4 flex flex-wrap justify-between gap-2 font-bold">
+      <span>{site.previewNotice}</span>
+      <span>© {company.name}</span>
+    </div>
+  </div>
+</footer>

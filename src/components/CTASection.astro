@@ -1,0 +1,15 @@
+---
+import { company } from '../lib/content';
+import { withBase } from '../lib/url';
+const tel = company.offices[0].tel!;
+---
+<section class="on-navy section" aria-labelledby="cta-h">
+  <div class="wrap text-center">
+    <h2 id="cta-h" class="text-2xl font-extrabold mb-6">資料請求・ご相談はこちら</h2>
+    <div class="flex flex-wrap justify-center gap-3">
+      <a class="btn btn-light" href={withBase('downloads/')}>図面・カタログDL</a>
+      <a class="btn btn-light" href={withBase('contact/')}>お問い合わせ</a>
+      <a class="btn btn-light" href={`tel:${tel}`}>TEL {tel}</a>
+    </div>
+  </div>
+</section>

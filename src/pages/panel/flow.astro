@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+import Img from '../../components/Img.astro';
+import PendingBadge from '../../components/PendingBadge.astro';
+import { flow } from '../../lib/content';
+---
+<BaseLayout title="施工までの流れ" crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: '施工までの流れ' }]}>
+  <PageHero title="施工までの流れ" lead="提案から製作、施工まで一貫して対応します。" />
+  <section class="section"><div class="wrap">
+    <ol class="grid gap-4 md:grid-cols-5">
+      {flow.steps.map((s, i) => (
+        <li class="card"><p class="text-3xl font-extrabold">{i + 1}</p><p class="text-xl font-extrabold">{s.title}</p><p class="mt-1">{s.body}</p></li>
+      ))}
+    </ol>
+  </div></section>
+  <section class="section bg-tint"><div class="wrap">
+    <h2 class="h2">施工支援設備</h2>
+    <div class="grid gap-6 md:grid-cols-2">
+      {flow.equipment.map((e) => (
+        <article class="card">
+          <Img src={e.image} alt={`${e.name} 仮画像`} class="w-full h-auto mb-3" />
+          <h3 class="text-2xl font-extrabold">{e.name}</h3>
+          <p>{e.body}</p>
+          <table class="tbl mt-3"><tbody><tr><th scope="row">型式</th><td>{e.models.join(' / ')}{e.specsPending && <PendingBadge />}</td></tr></tbody></table>
+        </article>
+      ))}
+    </div>
+  </div></section>
+  <CTASection />
+</BaseLayout>

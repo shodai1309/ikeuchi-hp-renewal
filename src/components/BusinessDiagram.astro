@@ -1,0 +1,17 @@
+---
+import { businesses } from '../lib/content';
+import { withBase } from '../lib/url';
+import Icon from './Icon.astro';
+---
+<ul class="grid gap-4 md:grid-cols-3">
+  {businesses.items.map((b) => (
+    <li>
+      <a href={withBase(b.href)} class="card block h-full text-center no-underline hover:bg-tint" style="color:#0b1220">
+        <span class="inline-flex" style="color:#0b1b3a"><Icon name={b.icon} class="w-16 h-16" /></span>
+        <span class="block text-2xl font-extrabold mt-2">{b.title}</span>
+        <span class="block font-bold">{b.subtitle}</span>
+        <span class="block mt-2">{b.line}</span>
+      </a>
+    </li>
+  ))}
+</ul>

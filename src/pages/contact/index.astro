@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import { contact } from '../../lib/content';
+import { withBase } from '../../lib/url';
+const fields: { id: string; label: string; type: 'text' | 'email' | 'tel'; required?: boolean }[] = [
+  { id: 'name', label: '氏名', type: 'text', required: true },
+  { id: 'kana', label: 'カナ', type: 'text', required: true },
+  { id: 'company', label: '会社名', type: 'text' },
+  { id: 'dept', label: '部署', type: 'text' },
+  { id: 'email', label: 'メール', type: 'email', required: true },
+  { id: 'tel', label: '電話', type: 'tel' },
+  { id: 'address', label: '住所', type: 'text' },
+];
+const input = 'w-full border-2 border-navy rounded p-2 bg-white';
+---
+<BaseLayout title="お問い合わせ" crumbs={[{ label: 'お問い合わせ' }]}>
+  <PageHero title="お問い合わせ・資料請求" />
+  <section class="section"><div class="wrap max-w-3xl">
+    <p class="card font-extrabold mb-6" role="status">{contact.previewNotice}</p>
+    <form class="space-y-4" onsubmit="return false">
+      <div class="space-y-4">
+        <div><label for="category" class="font-bold block">種別</label>
+          <select id="category" class={input}>{contact.categories.map((c) => <option>{c}</option>)}</select></div>
+        {fields.map((f) => (
+          <div><label for={f.id} class="font-bold block">{f.label}{f.required && '（必須）'}</label>
+            <input id={f.id} type={f.type} class={input} /></div>
+        ))}
+        <div><label for="body" class="font-bold block">内容（必須）</label><textarea id="body" rows="6" class={input}></textarea></div>
+        <div><label class="font-bold"><input type="checkbox" /> <a href={withBase('privacy/')}>個人情報の取扱い</a>に同意する</label></div>
+        <button type="button" class="btn btn-outline" disabled>{contact.previewNotice}</button>
+      </div>
+    </form>
+  </div></section>
+</BaseLayout>

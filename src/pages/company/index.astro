@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import OfficeList from '../../components/OfficeList.astro';
+import ProductionBlock from '../../components/ProductionBlock.astro';
+import PendingBadge from '../../components/PendingBadge.astro';
+import CTASection from '../../components/CTASection.astro';
+import { company, history } from '../../lib/content';
+---
+<BaseLayout title="会社概要" crumbs={[{ label: '会社概要' }]}>
+  <PageHero title="会社概要" />
+  <section class="section"><div class="wrap">
+    <table class="tbl"><tbody>
+      <tr><th scope="row">社名</th><td>{company.name}</td></tr>
+      <tr><th scope="row">代表者</th><td>{company.representative.title} {company.representative.name}</td></tr>
+      <tr><th scope="row">{company.founded.label}</th><td>{company.founded.value}</td></tr>
+      <tr><th scope="row">{company.established.label}</th><td>{company.established.value}</td></tr>
+      <tr><th scope="row">資本金</th><td>{company.capital}</td></tr>
+      <tr><th scope="row">事業内容</th><td>{company.businessSummary}</td></tr>
+      <tr><th scope="row">{company.license.label}</th><td>{company.license.value}{company.license.pending && <PendingBadge label={company.license.pendingLabel} />}</td></tr>
+    </tbody></table>
+    <h2 class="h2 mt-10">拠点</h2>
+    <OfficeList />
+    <h2 class="h2 mt-10">生産体制</h2>
+    <ProductionBlock />
+    <h2 class="h2 mt-10">沿革</h2>
+    <table class="tbl"><tbody>{history.items.map((h) => <tr><th scope="row">{h.year}</th><td>{h.text}</td></tr>)}</tbody></table>
+  </div></section>
+  <CTASection />
+</BaseLayout>

@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+import Img from '../../components/Img.astro';
+import { miele } from '../../lib/content';
+---
+<BaseLayout title="ミーレ" crumbs={[{ label: 'ミーレ' }]}>
+  <PageHero title={miele.headline} lead={miele.summary} />
+  <section class="section"><div class="wrap grid gap-8 md:grid-cols-2">
+    <Img src={miele.image} alt="ミーレ 仮画像" class="w-full h-auto border-2 border-navy" />
+    <div>
+      <h2 class="h2">取扱カテゴリ</h2>
+      <ul class="grid gap-2 mb-6">{miele.categories.map((c) => <li class="card font-extrabold">{c.name}</li>)}</ul>
+      <h2 class="h2">ご連絡先</h2>
+      <p>{miele.audience}<br />TEL <a href={`tel:${miele.tel}`}>{miele.tel}</a></p>
+      <p class="mt-4"><a class="btn btn-primary" href={miele.instagram} rel="noopener noreferrer" target="_blank">公式Instagram</a></p>
+    </div>
+  </div></section>
+  <CTASection />
+</BaseLayout>

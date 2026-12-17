@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import { withBase } from '../lib/url';
+---
+<BaseLayout title="ページが見つかりません">
+  <PageHero title="ページが見つかりません" />
+  <section class="section"><div class="wrap">
+    <p>お探しのページは移動または削除された可能性があります。</p>
+    <p class="mt-4"><a class="btn btn-primary" href={withBase('')}>トップへ戻る</a></p>
+  </div></section>
+</BaseLayout>

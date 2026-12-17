@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+import CTASection from '../../components/CTASection.astro';
+import { getProductGroups } from '../../lib/content';
+const groups = getProductGroups();
+---
+<BaseLayout title="断熱パネル（e-Panel）" crumbs={[{ label: '断熱パネル' }]}>
+  <PageHero title="断熱パネル e-Panel" lead="高断熱、高気密で地球にやさしい省エネ型金属断熱パネル。事務所・倉庫・クリーンルーム・冷蔵庫に最適です。" />
+  <section class="section"><div class="wrap">
+    <h2 class="h2">内装</h2><ProductGrid items={groups.interior} />
+    <h2 class="h2 mt-10">外装</h2><ProductGrid items={groups.exterior} />
+  </div></section>
+  <CTASection />
+</BaseLayout>

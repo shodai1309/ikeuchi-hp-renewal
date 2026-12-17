@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHero from '../../../components/PageHero.astro';
+import CTASection from '../../../components/CTASection.astro';
+import { wguardFeatures } from '../../../lib/content';
+---
+<BaseLayout title="Wguard の特長" crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: 'Wguard', href: 'panel/wguard/' }, { label: '特長' }]}>
+  <PageHero title="Wguard の特長" lead="省エネ・安心・高効率・信頼" />
+  <section class="section"><div class="wrap grid gap-4 md:grid-cols-2">
+    {wguardFeatures.items.map((f) => (
+      <article class="card"><h2 class="text-2xl font-extrabold">{f.title}</h2><p class="font-bold mt-1">{f.short}</p><p class="mt-2">{f.body}</p></article>
+    ))}
+  </div></section>
+  <CTASection />
+</BaseLayout>

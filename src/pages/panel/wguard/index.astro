@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ProductDetail from '../../../components/ProductDetail.astro';
+import ProductionBlock from '../../../components/ProductionBlock.astro';
+import { getProduct } from '../../../lib/content';
+import { withBase } from '../../../lib/url';
+const p = getProduct('wguard');
+---
+<BaseLayout title="Wguard" description={p.summary} crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: 'Wguard' }]}>
+  <ProductDetail product={p} />
+  <section class="section"><div class="wrap">
+    <h2 class="h2">Wguard をもっと知る</h2>
+    <p class="flex flex-wrap gap-3">
+      <a class="btn btn-primary" href={withBase('panel/wguard/features/')}>特長</a>
+      <a class="btn btn-outline" href={withBase('panel/wguard/faq/')}>Q&amp;A</a>
+    </p>
+    <h2 class="h2 mt-10">生産体制</h2>
+    <ProductionBlock />
+  </div></section>
+</BaseLayout>
