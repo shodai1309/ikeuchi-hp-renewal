@@ -88,22 +88,16 @@
     <path d="M557.5 149v615m5 0V149" fill="none" stroke-width="1"/>
     <path d="M560 149v615"/>
 
-    <!-- 上部L形金物。見付けの下寄りに千鳥の2列。 -->
+    <!-- 上部L形金物。一般仕様の留付材は上下を縦にそろえ、横に間隔をあける。 -->
     <path d="M392 144l378-82v60l-378 69Z" fill="url(#wg-angle)"/>
     <use href="#wg-returns"/>
     <path d="M760 52l12 10v60h-2V63l-10-8ZM794 80l11 9v2l-9-7v54h-2Z"
       fill="#E5EBF0" stroke-width="1.5"/>
     <g>
-      <use href="#wg-screw" x="403" y="169"/><use href="#wg-screw" x="442" y="161"/>
-      <use href="#wg-screw" x="483" y="153"/><use href="#wg-screw" x="526" y="145"/>
-      <use href="#wg-screw" x="572" y="135"/><use href="#wg-screw" x="621" y="126"/>
-      <use href="#wg-screw" x="673" y="116"/><use href="#wg-screw" x="729" y="105"/>
-    </g>
-    <g>
-      <use href="#wg-screw" x="420" y="179"/><use href="#wg-screw" x="459" y="172"/>
-      <use href="#wg-screw" x="501" y="164"/><use href="#wg-screw" x="546" y="155"/>
-      <use href="#wg-screw" x="593" y="146"/><use href="#wg-screw" x="643" y="137"/>
-      <use href="#wg-screw" x="697" y="127"/><use href="#wg-screw" x="754" y="116"/>
+      <use href="#wg-screw" x="424" y="164"/><use href="#wg-screw" x="424" y="177"/>
+      <use href="#wg-screw" x="507" y="148"/><use href="#wg-screw" x="507" y="162"/>
+      <use href="#wg-screw" x="601" y="129"/><use href="#wg-screw" x="601" y="144"/>
+      <use href="#wg-screw" x="707" y="108"/><use href="#wg-screw" x="707" y="124"/>
     </g>
 
     <!-- 下部L形金物。床上の水平脚と、立ち上がり中央の1列。 -->
