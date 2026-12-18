@@ -1,4 +1,4 @@
----
+﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BusinessDiagram from '../components/BusinessDiagram.astro';
 import ProductGrid from '../components/ProductGrid.astro';
@@ -16,7 +16,7 @@ const pillars = [
 ---
 <BaseLayout>
   <!-- HERO -->
-  <section class="on-dark relative min-h-[86svh] flex items-center overflow-hidden">
+  <section class="on-dark relative min-h-[600px] md:min-h-[min(86svh,880px)] flex items-center overflow-hidden">
     <Img src={home.hero.image} alt="" class="absolute inset-0 w-full h-full object-cover" eager width={1600} height={900} />
     <div class="absolute inset-0 bg-gradient-to-r from-[#12171E]/90 via-[#12171E]/65 to-[#12171E]/25"></div>
     <div class="wrap relative w-full py-24">
