@@ -4,7 +4,7 @@ import PageHeader from '../components/PageHeader.astro';
 import { withBase } from '../lib/url';
 ---
 <BaseLayout title="ページが見つかりません">
-  <PageHeader en="404 NOT FOUND" title="ページが見つかりません" lead="お探しのページは移動または削除された可能性があります。" />
+  <PageHeader en="404 NOT FOUND" title="ページが見つかりません" lead={['お探しのページは', '移動または削除された可能性があります。']} />
   <section class="sec"><div class="wrap">
     <a class="btn arrow" href={withBase('')}>トップへ戻る</a>
   </div></section>

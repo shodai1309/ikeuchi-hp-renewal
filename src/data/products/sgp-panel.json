@@ -2,21 +2,20 @@
   "id": "sgp-panel",
   "name": "SGP PANEL",
   "kind": "interior",
-  "summary": "表面鋼板化粧パネル。",
+  "summary": "内装に使う表面鋼板化粧パネル。",
   "image": "images/ref/panel-warehouse-1.jpg",
   "features": [
-    "表面鋼板仕上げ",
-    "意匠性"
+    "鋼板で仕上げた壁面",
+    "清掃しやすい表面"
   ],
   "specs": [
     {
-      "label": "仕様",
-      "value": null
+      "label": "芯材",
+      "value": "石膏ボード／スタイロフォーム"
     }
   ],
   "certifications": [
-    "NM-2784",
-    "NM-2785"
+    "不燃材料認定"
   ],
   "order": {
     "leadTime": "色決定後 約1〜1.5か月",
@@ -24,5 +23,5 @@
   },
   "pdf": null,
   "pending": true,
-  "description": "表面に鋼板を用いた化粧パネル。意匠性と清掃性を備え、内装の仕上げ材として使えます。"
+  "description": "石膏ボードやスタイロフォームを芯材に使った内装仕上げ材です。表面を鋼板で仕上げ、不燃材料認定を受けています。"
 }

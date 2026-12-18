@@ -1,7 +1,7 @@
 {
   "global": [
     {
-      "label": "断熱パネル",
+      "label": "耐火・断熱パネル",
       "href": "panel/"
     },
     {
@@ -37,15 +37,15 @@
   ],
   "footer": [
     {
-      "title": "断熱パネル",
+      "title": "耐火・断熱パネル",
       "links": [
         {
-          "label": "e-Panel",
-          "href": "panel/"
+          "label": "耐火パネル Wguard",
+          "href": "panel/wguard/"
         },
         {
-          "label": "Wguard",
-          "href": "panel/wguard/"
+          "label": "断熱パネル e-Panel",
+          "href": "panel/#e-panel"
         },
         {
           "label": "施工までの流れ",

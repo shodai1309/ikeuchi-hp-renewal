@@ -2,16 +2,16 @@
   "id": "roof-panel",
   "name": "ROOF PANEL",
   "kind": "exterior",
-  "summary": "屋根用の金属断熱パネル。",
+  "summary": "工場や事務所の屋根用断熱パネル。",
   "image": "images/ref/panel-core-roof.jpg",
   "features": [
-    "屋根材",
-    "高断熱"
+    "屋根面の高い断熱性",
+    "断熱材と屋根材を一体化"
   ],
   "specs": [
     {
-      "label": "仕様",
-      "value": null
+      "label": "用途",
+      "value": "屋根"
     }
   ],
   "certifications": [],
@@ -21,5 +21,5 @@
   },
   "pdf": null,
   "pending": true,
-  "description": "屋根用の金属断熱パネル。屋根面に高い断熱性能をもたらします。"
+  "description": "屋根に金属断熱パネルを使うことで、夏は外から入る熱を、冬は室内から逃げる熱を抑えます。"
 }

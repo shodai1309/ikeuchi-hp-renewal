@@ -1,0 +1,6 @@
+---
+interface Props { text: string | string[] }
+const { text } = Astro.props;
+const phrases = Array.isArray(text) ? text : text.split(/(?<=[、。！？])/u);
+---
+{phrases.map((phrase) => <span class="inline-block max-w-full">{phrase}</span>)}

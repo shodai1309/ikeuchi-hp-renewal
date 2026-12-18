@@ -18,7 +18,7 @@ import home from '../data/home.json';
 import productIndex from '../data/products/index.json';
 
 export interface Product {
-  id: string; name: string; kind: 'interior' | 'exterior'; summary: string; image: string;
+  id: string; name: string; kind: 'fire' | 'interior' | 'exterior'; summary: string; image: string;
   description?: string; features: string[]; specs: { label: string; value: string | null }[]; certifications: string[];
   order: { leadTime: string; note: string }; pdf: string | null; pending: boolean;
 }
@@ -27,15 +27,17 @@ const productModules = import.meta.glob<Product>('../data/products/*.json', { ea
 const allProducts: Product[] = Object.entries(productModules)
   .filter(([k]) => !k.endsWith('/index.json')).map(([, v]) => v);
 
-export const getProducts = (): Product[] => allProducts;
 export const getProduct = (id: string): Product => {
   const p = allProducts.find((x) => x.id === id);
   if (!p) throw new Error(`product not found: ${id}`);
   return p;
 };
 export const getProductGroups = () => ({
-  interior: productIndex.interior.map(getProduct),
-  exterior: productIndex.exterior.map(getProduct),
+  fire: getProduct(productIndex.fire),
+  insulation: {
+    interior: productIndex.insulation.interior.map(getProduct),
+    exterior: productIndex.insulation.exterior.map(getProduct),
+  },
 });
 
 export { site, navigation, company, history, businesses, production, wguardFeatures, wguardFaq, flow, works, downloads, roof, miele, recruit, contact, news, home };

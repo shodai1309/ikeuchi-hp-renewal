@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
+import Phrases from '../../components/Phrases.astro';
 import OfficeList from '../../components/OfficeList.astro';
 import CTASection from '../../components/CTASection.astro';
 import Img from '../../components/Img.astro';
@@ -17,13 +18,26 @@ const rows: [string, string][] = [
 const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-5 border-b border-ink/20';
 ---
 <BaseLayout title="会社概要">
-  <PageHeader en="COMPANY" title="会社概要" image="images/ref/panel-factory.jpg" lead="明治28年6月創業。屋根・瓦から断熱パネル、住設まで。"
+  <PageHeader en="COMPANY" title="会社概要" image="images/ref/panel-factory.jpg" lead="明治28年6月創業。屋根・板金工事から、耐火・断熱パネルの施工、ミーレ家電の販売まで。"
     crumbs={[{ label: '会社概要' }]} />
   <section class="sec"><div class="wrap">
     <p class="label"><span class="num">01</span><span class="bar"></span>OUTLINE</p>
     <h2 class="h2">会社情報</h2>
     <dl class="mt-10 border-t border-ink">
-      {rows.map(([k, v]) => <div class={row}><dt class="md:col-span-3 font-bold">{k}</dt><dd class="md:col-span-9">{v}</dd></div>)}
+      {rows.map(([k, v]) => (
+        <div class={row}>
+          <dt class="md:col-span-3 font-bold">{k}</dt>
+          <dd class="md:col-span-9 text-balance"><Phrases text={v} /></dd>
+        </div>
+      ))}
+      <div class={row}>
+        <dt class="md:col-span-3 font-bold">主要取引先</dt>
+        <dd class="md:col-span-9">
+          <ul class="grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
+            {company.majorClients.map((client) => <li>{client}</li>)}
+          </ul>
+        </dd>
+      </div>
     </dl>
   </div></section>
   <section class="sec on-paper"><div class="wrap">
@@ -35,7 +49,7 @@ const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-5 border-b border-ink/20';
     <div class="md:col-span-6">
       <p class="label"><span class="num">03</span><span class="bar"></span>PRODUCTION</p>
       <h2 class="h2">{production.headline}</h2>
-      <p class="lead">{production.body}</p>
+      <p class="lead"><Phrases text={production.body} /></p>
     </div>
     <div class="photo md:col-span-6 aspect-[16/10]"><Img src="images/ref/panel-factory.jpg" alt="パネル生産" class="w-full h-full" /></div>
   </div></section>

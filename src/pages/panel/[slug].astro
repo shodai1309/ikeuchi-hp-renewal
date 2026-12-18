@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductDetail from '../../components/ProductDetail.astro';
-import { getProducts } from '../../lib/content';
+import { getProductGroups } from '../../lib/content';
 export function getStaticPaths() {
-  return getProducts().filter((p) => p.id !== 'wguard' && p.id !== 'flow').map((p) => ({ params: { slug: p.id }, props: { product: p } }));
+  const { interior, exterior } = getProductGroups().insulation;
+  return [...interior, ...exterior].map((product) => ({ params: { slug: product.id }, props: { product } }));
 }
 const { product } = Astro.props;
 ---
-<BaseLayout title={product.name} description={product.summary}>
+<BaseLayout title={`${product.name}｜断熱パネル e-Panel`} description={`断熱パネル「e-Panel」シリーズの${product.name}。${product.summary}`}>
   <ProductDetail product={product} />
 </BaseLayout>

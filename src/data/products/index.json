@@ -1,13 +1,7 @@
 {
-  "interior": [
-    "wguard",
-    "wall-panel",
-    "sgp-panel"
-  ],
-  "exterior": [
-    "metal-panel",
-    "mosaic-panel",
-    "p-metal-panel",
-    "roof-panel"
-  ]
+  "fire": "wguard",
+  "insulation": {
+    "interior": ["wall-panel", "sgp-panel"],
+    "exterior": ["metal-panel", "mosaic-panel", "p-metal-panel", "roof-panel"]
+  }
 }

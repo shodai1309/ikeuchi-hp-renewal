@@ -2,12 +2,15 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import Faq from '../../components/Faq.astro';
+import RobotPhotos from '../../components/RobotPhotos.astro';
 import { recruit } from '../../lib/content';
 import { withBase } from '../../lib/url';
 const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-4 border-b border-ink/20';
 ---
 <BaseLayout title="採用情報">
-  <PageHeader en="RECRUIT" title={recruit.hero.title} image={recruit.hero.image} lead={recruit.hero.lead} crumbs={[{ label: '採用情報' }]} />
+  <PageHeader en="RECRUIT" title={recruit.hero.title} lead={recruit.hero.lead} crumbs={[{ label: '採用情報' }]}>
+    <RobotPhotos slot="photo" angle="side" />
+  </PageHeader>
   <section class="sec"><div class="wrap grid gap-10 md:grid-cols-12">
     <div class="md:col-span-5">
       <p class="label"><span class="num">01</span><span class="bar"></span>MESSAGE</p>

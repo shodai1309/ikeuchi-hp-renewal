@@ -1,15 +1,16 @@
 {
-  "headline": "1社で、建築の外皮から住設まで。",
-  "lead": "屋根・外壁・内装・住設。建物を構成する層を、ひとつの会社で提案から施工まで支えています。",
+  "headline": "1社で、屋根・壁・設備まで。",
+  "lead": "屋根・板金工事から、耐火・断熱パネルの製作と施工、ミーレ家電の販売まで。池内商店の3つの事業をご紹介します。",
   "items": [
     {
       "id": "panel",
       "no": "01",
-      "en": "INSULATION PANEL",
-      "title": "断熱パネル",
-      "subtitle": "e-Panel / Wguard",
-      "line": "高断熱・高気密の金属断熱パネルを、提案・製作・施工まで一貫して手がけます。",
-      "points": ["内装：Wguard / WALL / SGP", "外装：METAL / MOSAIC / P-METAL / ROOF", "K's ROBOT による施工"],
+      "en": "PANEL",
+      "title": "耐火・断熱パネル",
+      "scope": "間仕切・外壁・内装",
+      "subtitle": "提案から製作・施工まで",
+      "line": "耐火間仕切壁から内装・外壁・屋根まで、建物の用途に合わせてパネルを選びます。",
+      "points": ["耐火パネル（Wguard）｜耐火区画・延焼防止", "断熱パネル（e-Panel）｜温度管理・省エネ"],
       "image": "images/ref/panel-interior-1.jpg",
       "href": "panel/"
     },
@@ -18,8 +19,9 @@
       "no": "02",
       "en": "ROOF & KAWARA",
       "title": "屋根・瓦・板金",
+      "scope": "屋根工事",
       "subtitle": "原点の事業",
-      "line": "「ないものは作る」を原点に、和瓦・洋瓦から板金まで、屋根工事を受け継いできました。",
+      "line": "「ないものは作る」を原点に、和瓦・洋瓦から板金まで、屋根工事の技を受け継いできました。",
       "points": ["和瓦・洋瓦", "板金工事", "瓦工事経歴"],
       "image": "images/ref/roof-kawara-1.jpg",
       "href": "roof/"
@@ -29,8 +31,9 @@
       "no": "03",
       "en": "MIELE",
       "title": "ミーレ家電",
+      "scope": "プレミアム住設",
       "subtitle": "販売一次代理店",
-      "line": "ドイツのプレミアム家電ブランド、ミーレの一次代理店として法人向けに販売します。",
+      "line": "ドイツのプレミアム家電ブランド、ミーレの一次代理店として、法人のお客様に家電を販売します。",
       "points": ["食器洗い機", "調理機器", "ランドリー機器"],
       "image": "images/ref/miele-kitchen-dark.jpg",
       "href": "miele/"

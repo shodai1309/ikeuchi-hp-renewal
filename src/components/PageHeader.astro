@@ -1,17 +1,21 @@
 ---
 import Img from './Img.astro';
 import Breadcrumb from './Breadcrumb.astro';
-interface Props { en: string; title: string; lead?: string; image?: string; crumbs?: { label: string; href?: string }[] }
+import Phrases from './Phrases.astro';
+interface Props { en: string; title: string | string[]; lead?: string | string[]; image?: string; crumbs?: { label: string; href?: string }[] }
 const { en, title, lead, image, crumbs = [] } = Astro.props;
 ---
 <section class="on-dark relative overflow-hidden">
   {image && <Img src={image} alt="" class="absolute inset-0 w-full h-full object-cover" eager />}
   {image && <div class="absolute inset-0 scrim-l"></div>}
-  <div class="wrap relative py-14 md:py-24">
-    <Breadcrumb crumbs={crumbs} />
-    <p class="label mt-10"><span class="bar"></span>{en}</p>
-    <h1 class="text-3xl md:text-5xl mt-4">{title}</h1>
-    {lead && <p class="mt-5 max-w-2xl">{lead}</p>}
+  <div class:list={['wrap relative py-14 md:py-24', { 'grid gap-8 md:grid-cols-2 md:items-center': Astro.slots.has('photo') }]}>
+    <div>
+      <Breadcrumb crumbs={crumbs} />
+      <p class="label mt-10"><span class="bar"></span>{en}</p>
+      <h1 class="text-3xl md:text-5xl mt-4"><Phrases text={title} /></h1>
+      {lead && <p class="mt-5 max-w-2xl text-balance"><Phrases text={lead} /></p>}
+    </div>
+    <slot name="photo" />
   </div>
   <div class="relative wrap"><div class="h-px bg-accent w-24"></div></div>
 </section>

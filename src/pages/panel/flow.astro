@@ -3,11 +3,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import CTASection from '../../components/CTASection.astro';
 import Img from '../../components/Img.astro';
+import RobotPhotos from '../../components/RobotPhotos.astro';
 import { flow } from '../../lib/content';
 ---
-<BaseLayout title="施工までの流れ">
-  <PageHeader en="FLOW / ENGINEERING" title="施工までの流れ" image="images/ref/robot-site-2.jpg" lead="提案から製作、施工まで。ひとつの窓口で一貫して管理します。"
-    crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: '施工までの流れ' }]} />
+<BaseLayout title="施工までの流れ" description="耐火・断熱パネルの提案から製作、施工までの流れと、耐火パネル「Wguard」の建込ロボット「e-robot」をご紹介します。">
+  <PageHeader en="FLOW / ENGINEERING" title="施工までの流れ" lead="耐火・断熱パネルの提案から、製作・施工まで一貫して担います。"
+    crumbs={[{ label: '耐火・断熱パネル', href: 'panel/' }, { label: '施工までの流れ' }]}>
+    <Img slot="photo" {...flow.robot.unit} width={2364} height={1773} class="w-full h-auto" eager />
+  </PageHeader>
   <section class="sec"><div class="wrap">
     <p class="label"><span class="num">01</span><span class="bar"></span>STEPS</p>
     <h2 class="h2">ご相談から施工まで</h2>
@@ -21,21 +24,19 @@ import { flow } from '../../lib/content';
       ))}
     </ol>
   </div></section>
-  <section class="sec on-dark"><div class="wrap">
-    <p class="label"><span class="num">02</span><span class="bar"></span>EQUIPMENT</p>
-    <h2 class="h2">施工を支える設備</h2>
-    <div class="mt-12 grid gap-12 md:grid-cols-2">
+  <section class="sec on-dark"><div class="wrap grid gap-10 md:grid-cols-2 md:items-center">
+    <div>
+      <p class="label"><span class="num">02</span><span class="bar"></span>EQUIPMENT</p>
+      <h2 class="h2">施工を支える設備</h2>
       {flow.equipment.map((e) => (
-        <article>
-          <div class="photo aspect-[16/10]"><Img src={e.image} alt={e.name} class="w-full h-full" /></div>
-          <h3 class="font-en font-bold text-2xl mt-5 pt-4 border-t border-white">{e.name}</h3>
+        <article class="mt-8 pt-4 border-t border-white">
+          <h3 class="font-en font-bold text-2xl">{e.name}</h3>
           <p class="mt-2">{e.body}</p>
-          <dl class="mt-4 border-t border-white/35">
-            <div class="flex gap-6 py-3 border-b border-white/35"><dt class="font-bold">型式</dt><dd class="font-en">{e.models.join(' / ')}</dd></div>
-          </dl>
+          {e.model && <p class="mt-2 text-sm">型式　{e.model}</p>}
         </article>
       ))}
     </div>
+    <RobotPhotos angle="side" />
   </div></section>
   <CTASection />
 </BaseLayout>

@@ -3,11 +3,17 @@
     { "title": "提案", "body": "ご要望をうかがい、最適な仕様をご提案します。" },
     { "title": "契約", "body": "お見積り・ご契約。" },
     { "title": "施工図承認", "body": "施工図をご確認いただき承認。" },
-    { "title": "パネル製作", "body": "受注生産。色決定後 約1〜1.5か月。" },
+    { "title": "パネル製作", "body": "色決定後、約1〜1.5か月。" },
     { "title": "施工", "body": "専用設備で安全・高効率に施工。" }
   ],
+  "robot": {
+    "unit": { "src": "images/ref/e-robot-unit-landscape-04.jpg", "alt": "池内商店のロゴが入った建込ロボット e-robot" },
+    "lift": { "src": "images/ref/e-robot-site-lift-01.jpg", "alt": "物流倉庫で大型パネルを持ち上げるe-robot" },
+    "install": { "src": "images/ref/e-robot-site-install-02.jpg", "alt": "壁面に沿って大型パネルを立て込むe-robot" },
+    "side": { "src": "images/ref/e-robot-site-lift-03.jpg", "alt": "e-robotがパネルを持ち上げる様子を別の角度から見たところ" }
+  },
   "equipment": [
-    { "id": "ks-robot", "name": "K's ROBOT", "image": "images/ref/robot-site-1.jpg", "models": ["Ks-600", "Ks-1000"], "body": "パネル施工を支援する専用ロボット。重量のあるパネルの取付けを少人数で安全に行います。" },
-    { "id": "vacuum-lift", "name": "バキュームリフト", "image": "images/ref/robot-machine.jpg", "models": ["RM200C-8-G20"], "body": "パネルを吸着して持ち上げ、少人数で安全に施工します。" }
+    { "name": "e-robot", "body": "耐火パネル「Wguard」専用の建込ロボットです。パネルを持ち上げ、所定の位置に立て込みます。" },
+    { "name": "バキュームリフト", "model": "RM200C-8-G20", "body": "パネルの表面を吸着し、持ち上げて移動します。" }
   ]
 }

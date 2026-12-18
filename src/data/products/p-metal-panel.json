@@ -2,15 +2,16 @@
   "id": "p-metal-panel",
   "name": "P-METAL PANEL",
   "kind": "exterior",
-  "summary": "外壁用の金属パネル。",
+  "summary": "金属で仕上げた外壁用断熱パネル。",
   "image": "images/ref/panel-core-exterior.jpg",
   "features": [
-    "外壁材"
+    "外壁の断熱と仕上げを一枚で実現",
+    "強度と意匠性を兼ね備えた金属製の外壁材"
   ],
   "specs": [
     {
-      "label": "仕様",
-      "value": null
+      "label": "用途",
+      "value": "外壁"
     }
   ],
   "certifications": [],
@@ -20,5 +21,5 @@
   },
   "pdf": null,
   "pending": true,
-  "description": "外壁用の金属パネル。外装に求められる強度と見た目を両立します。"
+  "description": "工場や事務所の外壁を金属パネルで仕上げ、壁を通じた熱の移動を抑えます。"
 }

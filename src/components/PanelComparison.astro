@@ -1,0 +1,53 @@
+---
+import Img from './Img.astro';
+import Phrases from './Phrases.astro';
+import { getProductGroups } from '../lib/content';
+import { withBase } from '../lib/url';
+
+interface Props { current?: 'fire' | 'insulation' }
+const { current } = Astro.props;
+const { fire, insulation } = getProductGroups();
+const families = [
+  {
+    id: 'fire', label: '耐火パネル', name: fire.name, href: withBase('panel/wguard/'),
+    image: fire.image, alt: '耐火間仕切壁の施工例',
+    purpose: '耐火区画・延焼防止', core: 'ロックウール保温板', approval: '1時間耐火構造認定',
+    use: '物流倉庫や工場の耐火間仕切壁', link: 'Wguardの詳細',
+  },
+  {
+    id: 'insulation', label: '断熱パネル', name: 'e-Panel', href: '#e-panel',
+    image: insulation.interior[0].image, alt: '断熱パネルを使った内装',
+    purpose: '温度管理・省エネ', core: 'ポリイソシアヌレートフォーム（PIR）など', approval: '不燃材料認定（WALL・SGP）',
+    use: '冷凍・冷蔵庫、クリーンルーム、外壁・屋根', link: 'e-Panelの製品一覧',
+  },
+];
+---
+<div class:list={['grid md:grid-cols-2 md:gap-12', current ? 'gap-5' : 'gap-14']} role="group" aria-label="耐火パネルと断熱パネルの比較">
+  {families.map((family) => (
+    <div class:list={['border-t pt-4', current === family.id ? 'border-accent border-t-2' : 'border-ink']}>
+      <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+        <p class="font-serif font-semibold text-xl">{family.label}</p>
+        <p class:list={['font-en font-bold tracking-tight', current ? 'text-xl' : 'text-3xl md:text-4xl']}>{family.name}</p>
+      </div>
+      {!current && <div class="photo aspect-[16/9] mt-5"><Img src={family.image} alt={family.alt} /></div>}
+      {current ? (
+        <div class="mt-2 text-sm">
+          <p class="flex flex-wrap gap-x-3"><b>{family.purpose}</b><span>{family.approval}</span></p>
+          <p>{family.id === 'fire'
+            ? 'ロックウールを芯材に使った耐火間仕切壁'
+            : <Phrases text="WALLはPIR、SGPは石膏ボード／スタイロフォーム" />}</p>
+        </div>
+      ) : (
+        <dl class="mt-5">
+          {[['目的', family.purpose], ['主な芯材', family.core], ['主な認定', family.approval], ['用途', family.use]].map(([label, value]) => (
+            <div class="grid grid-cols-[5rem_1fr] gap-2 py-3 border-b border-ink/20 text-sm md:text-base">
+              <dt class="font-bold">{label}</dt>
+              <dd><Phrases text={value} /></dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {!current && <a class="btn btn-ghost arrow mt-6" href={family.href}>{family.link}</a>}
+    </div>
+  ))}
+</div>

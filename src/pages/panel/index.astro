@@ -5,17 +5,17 @@ import ProductGrid from '../../components/ProductGrid.astro';
 import CTASection from '../../components/CTASection.astro';
 import { withBase } from '../../lib/url';
 ---
-<BaseLayout title="断熱パネル（e-Panel）">
-  <PageHeader en="INSULATION PANEL / e-Panel" title="断熱パネル e-Panel" image="images/ref/panel-factory.jpg"
-    lead="高断熱、高気密で地球にやさしい省エネ型金属断熱パネル。事務所・倉庫・クリーンルーム・冷蔵庫に最適です。"
-    crumbs={[{ label: '断熱パネル' }]} />
+<BaseLayout title="耐火パネル Wguard・断熱パネル e-Panel" description="耐火間仕切壁用のWguardと、冷凍・冷蔵庫やクリーンルーム、外壁・屋根向けの高断熱パネルe-Panel。芯材、認定、用途の違いをご紹介します。">
+  <PageHeader en="PANEL" title="耐火・断熱パネル" image="images/ref/panel-factory.jpg"
+    lead="耐火区画にはWguard。温度管理にはe-Panel。"
+    crumbs={[{ label: '耐火・断熱パネル' }]} />
   <section class="sec"><div class="wrap">
     <p class="label"><span class="num">01</span><span class="bar"></span>LINEUP</p>
-    <h2 class="h2">製品ラインナップ</h2>
+    <h2 class="h2">用途で選ぶ、2つのパネル</h2>
     <div class="mt-12"><ProductGrid /></div>
   </div></section>
   <section class="sec on-paper"><div class="wrap grid gap-6 md:grid-cols-3">
-    {[['施工までの流れ', 'panel/flow/', '提案から製作・施工まで'], ['Wguard の特長', 'panel/wguard/features/', '省エネ・安心・高効率・信頼'], ['図面・カタログ', 'downloads/', 'フォーム不要で即ダウンロード']].map(([t, h, d], i) => (
+    {[['施工までの流れ', 'panel/flow/', '提案から製作・施工まで'], ['Wguardの特長', 'panel/wguard/features/', '1時間耐火構造認定と施工方法'], ['図面・カタログ', 'downloads/', 'パネルの基準図と製品資料']].map(([t, h, d], i) => (
       <a href={withBase(h)} class="block border-t border-ink pt-5 hover:border-accent">
         <p class="font-en text-sm font-semibold text-accent">{String(i + 1).padStart(2, '0')}</p>
         <p class="font-serif font-semibold text-xl mt-1 arrow">{t}　</p>

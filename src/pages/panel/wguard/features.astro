@@ -3,16 +3,26 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import CTASection from '../../../components/CTASection.astro';
 import Img from '../../../components/Img.astro';
-import { wguardFeatures } from '../../../lib/content';
-const imgs = ['images/ref/wguard-section-1.jpg', 'images/ref/panel-core-wall.jpg', 'images/ref/robot-site-1.jpg', 'images/ref/wguard-site.jpg'];
+import PanelComparison from '../../../components/PanelComparison.astro';
+import { flow, wguardFeatures } from '../../../lib/content';
+const photos: Record<string, string> = {
+  fire: 'images/ref/wguard-section-1.jpg',
+  strength: 'images/ref/wguard-section-2.jpg',
+  finish: 'images/ref/wguard-site.jpg',
+};
 ---
-<BaseLayout title="Wguard の特長">
-  <PageHeader en="WGUARD / FEATURES" title="Wguard の特長" image="images/ref/wguard-site.jpg" lead="省エネ・安心・高効率・信頼。4つの柱でお客様の建物を支えます。"
-    crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: 'Wguard', href: 'panel/wguard/' }, { label: '特長' }]} />
+<BaseLayout title="耐火パネル Wguardの特長" description="ロックウールを芯材に使った耐火パネル「Wguard」。1時間耐火構造認定、倉庫業法対応仕様、e-robotによる施工と鋼板の種類をご紹介します。">
+  <PageHeader en="FIRE-RESISTANT PANEL / FEATURES" title="Wguardの特長" image="images/ref/wguard-site.jpg" lead="耐火間仕切壁で倉庫や工場を区画し、火災時の延焼を防ぎます。"
+    crumbs={[{ label: '耐火・断熱パネル', href: 'panel/' }, { label: 'Wguard', href: 'panel/wguard/' }, { label: '特長' }]} />
+  <div class="wrap pt-10 md:pt-14"><PanelComparison current="fire" /></div>
   <section class="sec"><div class="wrap space-y-16 md:space-y-24">
     {wguardFeatures.items.map((f, i) => (
       <article class="grid gap-8 md:grid-cols-12 md:items-center">
-        <div class={`photo aspect-[16/10] md:col-span-7 ${i % 2 ? 'md:order-2' : ''}`}><Img src={imgs[i]} alt={f.title} class="w-full h-full" /></div>
+        <div class={`md:col-span-7 ${i % 2 ? 'md:order-2' : ''}`}>
+          {f.id === 'robot'
+            ? <Img {...flow.robot.unit} width={2364} height={1773} class="w-full h-auto" />
+            : <Img src={photos[f.id]} alt={f.title} class="w-full h-auto" />}
+        </div>
         <div class={`md:col-span-5 ${i % 2 ? 'md:order-1' : ''}`}>
           <p class="ghost-no text-7xl">{String(i + 1).padStart(2, '0')}</p>
           <h2 class="text-3xl mt-4 pt-4 border-t border-ink">{f.title}</h2>

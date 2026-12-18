@@ -1,12 +1,13 @@
 ---
 import { withBase } from '../lib/url';
+import Phrases from './Phrases.astro';
 ---
 <section class="sec bg-white border-t border-ink/20" aria-labelledby="cta-h">
   <div class="wrap grid gap-8 md:grid-cols-12 md:items-end">
     <div class="md:col-span-7">
       <p class="label"><span class="bar"></span>CONTACT</p>
       <h2 id="cta-h" class="h2">資料請求・ご相談はこちら</h2>
-      <p class="lead">製品のご相談、図面・カタログのご請求は、お気軽にお問い合わせください。</p>
+      <p class="lead"><Phrases text="製品のご相談、図面・カタログのご請求は、お気軽にお問い合わせください。" /></p>
     </div>
     <div class="md:col-span-5 flex flex-wrap gap-3 md:justify-end">
       <a class="btn btn-ghost arrow" href={withBase('downloads/')}>図面・カタログDL</a>

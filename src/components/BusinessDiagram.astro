@@ -6,7 +6,7 @@ const tiles = [90, 105, 120, 135, 150].map((y) => {
 });
 ---
 <figure class="grid gap-8 md:grid-cols-12 md:items-center border border-ink bg-white p-5 md:p-10">
-  <svg viewBox="0 0 600 380" role="img" aria-label="建物の断面図。屋根・瓦・板金、外装・断熱パネル、住設（ミーレ）を1社で担う構造を示す" class="md:col-span-7 w-full h-auto">
+  <svg viewBox="0 0 600 380" role="img" aria-label="建物の断面図。耐火・断熱パネル、屋根・瓦・板金、ミーレ家電の3事業" class="md:col-span-7 w-full h-auto">
     <defs>
       <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
         <line x1="0" y1="0" x2="0" y2="8" stroke="#12171E" stroke-width="1" />
@@ -50,7 +50,7 @@ const tiles = [90, 105, 120, 135, 150].map((y) => {
       {businesses.items.map((b) => (
         <li class="flex items-baseline gap-4 py-4 border-b border-ink/20">
           <span class="font-en font-semibold text-accent">{b.no}</span>
-          <span><span class="font-serif font-semibold text-lg">{b.id === 'panel' ? '外装・内装 断熱パネル' : b.title}</span><span class="block text-sm">{b.id === 'panel' ? '外壁から内装まで' : b.id === 'roof' ? '屋根の外皮' : '空間を彩る住設'}</span></span>
+          <span><span class="font-serif font-semibold text-lg">{b.title}</span><span class="block text-sm">{b.scope}</span></span>
         </li>
       ))}
     </ol>

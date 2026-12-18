@@ -1,5 +1,5 @@
 {
-  "note": "フォーム入力なしで、すぐにダウンロードできます。",
+  "note": "耐火パネル「Wguard」の基準図と、各パネルの製品資料をご案内します。",
   "items": [
     { "id": "d1", "title": "Wguard パンフレット", "file": null, "format": "PDF", "size": null, "updated": null, "ready": false },
     { "id": "d2", "title": "Wguard t100 基準図", "file": null, "format": "PDF", "size": null, "updated": null, "ready": false },

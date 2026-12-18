@@ -2,26 +2,24 @@
   "id": "metal-panel",
   "name": "METAL PANEL",
   "kind": "exterior",
-  "summary": "外壁用の金属断熱パネル。",
+  "summary": "工場や事務所の外壁用断熱パネル。",
   "image": "images/ref/panel-exterior-wall.jpg",
   "features": [
-    "外壁材",
-    "高断熱"
+    "壁を通じた熱の移動を抑える高断熱仕様",
+    "パネル一枚で外壁の仕上げまで完了"
   ],
   "specs": [
     {
-      "label": "仕様",
-      "value": null
+      "label": "用途",
+      "value": "外壁"
     }
   ],
-  "certifications": [
-    "FR030RF-0840（30分耐火）"
-  ],
+  "certifications": [],
   "order": {
     "leadTime": "色決定後 約1〜1.5か月",
     "note": "受注生産"
   },
   "pdf": null,
   "pending": true,
-  "description": "建物の外壁に用いる金属断熱パネル。断熱と外装仕上げを一枚で担います。"
+  "description": "外壁の断熱材と仕上げ材を一体化し、現場での施工工程を減らします。"
 }

@@ -2,16 +2,16 @@
   "id": "mosaic-panel",
   "name": "MOSAIC PANEL",
   "kind": "exterior",
-  "summary": "意匠性のある外壁パネル。",
+  "summary": "意匠性を重視した外壁用断熱パネル。",
   "image": "images/ref/hero-exterior-2.jpg",
   "features": [
-    "外壁材",
-    "意匠性"
+    "建物の外観を引き立てる表面仕上げ",
+    "断熱材と外壁材を一体化"
   ],
   "specs": [
     {
-      "label": "仕様",
-      "value": null
+      "label": "用途",
+      "value": "外壁"
     }
   ],
   "certifications": [],
@@ -21,5 +21,5 @@
   },
   "pdf": null,
   "pending": true,
-  "description": "意匠性に配慮した外壁用パネル。建物の表情をつくる外装材です。"
+  "description": "工場や事務所の外壁に使います。室内の温度を保ちながら、外観にもこだわりたい建物に適しています。"
 }

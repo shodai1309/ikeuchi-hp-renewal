@@ -2,21 +2,28 @@
   "id": "wall-panel",
   "name": "WALL PANEL",
   "kind": "interior",
-  "summary": "高断熱の内装壁パネル。",
+  "summary": "冷凍・冷蔵庫向けの内装断熱パネル。",
   "image": "images/ref/panel-interior-2.jpg",
   "features": [
-    "高断熱",
-    "高気密"
+    "高い断熱性で室内の温度管理を支援",
+    "用途に合わせて選べる5種類の厚さ"
   ],
   "specs": [
     {
-      "label": "仕様",
-      "value": null
+      "label": "芯材",
+      "value": "ポリイソシアヌレートフォーム（PIR）"
+    },
+    {
+      "label": "厚さ",
+      "value": "50・75・100・150・200 mm"
+    },
+    {
+      "label": "重量",
+      "value": "13〜19 kg/m²"
     }
   ],
   "certifications": [
-    "NM-3065",
-    "NM-3495"
+    "不燃材料認定"
   ],
   "order": {
     "leadTime": "色決定後 約1〜1.5か月",
@@ -24,5 +31,5 @@
   },
   "pdf": null,
   "pending": true,
-  "description": "高断熱・高気密を実現する内装用の壁パネル。省エネで快適な室内環境をつくります。"
+  "description": "ポリイソシアヌレートフォーム（PIR）を芯材に使い、壁を通じた熱の移動を抑えます。低温倉庫や食品工場、クリーンルームの内装にも使えます。"
 }

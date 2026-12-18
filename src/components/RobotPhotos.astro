@@ -1,0 +1,12 @@
+---
+import Img from './Img.astro';
+import { flow } from '../lib/content';
+interface Props { angle?: 'lift' | 'side' }
+const { angle = 'lift' } = Astro.props;
+const { robot } = flow;
+---
+<div class="grid grid-cols-2 gap-3 md:gap-4">
+  {[robot[angle], robot.install].map((photo) => (
+    <Img {...photo} width={1080} height={1920} class="w-full h-auto" />
+  ))}
+</div>
