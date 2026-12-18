@@ -6,7 +6,7 @@ import Img from '../../components/Img.astro';
 import { roof } from '../../lib/content';
 ---
 <BaseLayout title="屋根・瓦・板金">
-  <PageHeader en="ROOF & KAWARA" title="屋根・瓦・板金" image={roof.image} lead={roof.lead}
+  <PageHeader en="ROOF & KAWARA" title="屋根・瓦・板金" lead={roof.lead}
     crumbs={[{ label: '屋根・瓦・板金' }]} />
   <section class="sec"><div class="wrap space-y-16 md:space-y-24">
     {roof.sections.map((s, i) => (

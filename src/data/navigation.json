@@ -13,10 +13,6 @@
       "href": "roof/"
     },
     {
-      "label": "ミーレ",
-      "href": "miele/"
-    },
-    {
       "label": "会社概要",
       "href": "company/"
     },
@@ -69,7 +65,7 @@
           "href": "roof/"
         },
         {
-          "label": "ミーレ",
+          "label": "ミーレ家電の卸売",
           "href": "miele/"
         }
       ]

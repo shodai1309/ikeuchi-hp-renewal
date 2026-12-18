@@ -6,11 +6,11 @@ import Img from '../../components/Img.astro';
 import { miele } from '../../lib/content';
 ---
 <BaseLayout title="ミーレ">
-  <PageHeader en="MIELE" title={miele.headline} image={miele.image} lead={miele.summary} crumbs={[{ label: 'ミーレ' }]} />
+  <PageHeader en="MIELE" title={miele.headline} lead={miele.summary} crumbs={[{ label: 'ミーレ' }]} />
   <section class="sec"><div class="wrap grid gap-12 md:grid-cols-12">
     <div class="md:col-span-7 grid grid-cols-2 gap-4">
-      <div class="photo col-span-2 aspect-[16/9]"><Img src={miele.images[0]} alt="ミーレ キッチン" class="w-full h-full" /></div>
-      <div class="photo col-span-2 aspect-[16/9]"><Img src={miele.images[1]} alt="ミーレ ディテール" class="w-full h-full" /></div>
+      <Img src={miele.images[0]} alt="ミーレ キッチン" class="col-span-2 h-auto" />
+      <Img src={miele.images[1]} alt="ミーレ ディテール" class="col-span-2 h-auto" />
     </div>
     <div class="md:col-span-5">
       <p class="label"><span class="num">01</span><span class="bar"></span>CATEGORY</p>

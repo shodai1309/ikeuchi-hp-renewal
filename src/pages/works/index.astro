@@ -8,7 +8,7 @@ import { works } from '../../lib/content';
 const cats = ['すべて', ...new Set(works.items.map((w) => w.category))];
 ---
 <BaseLayout title="施工実績">
-  <PageHeader en="WORKS" title="施工実績" image="images/ref/panel-warehouse-2.jpg" lead="耐火パネル・断熱パネルの施工と、瓦工事の実績をご紹介します。"
+  <PageHeader en="WORKS" title="施工実績" image="images/ref/panel-interior-wide.jpg" lead="耐火パネル・断熱パネルの施工と、瓦工事の実績をご紹介します。"
     crumbs={[{ label: '施工実績' }]} />
   <section class="sec"><div class="wrap">
     <div class="flex flex-wrap gap-2" role="group" aria-label="種別で絞り込み">
@@ -17,13 +17,14 @@ const cats = ['すべて', ...new Set(works.items.map((w) => w.category))];
     <ul class="mt-12 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
       {works.items.map((w) => (
         <li data-cat={w.category}>
-          <div class="photo aspect-[4/3]"><Img src={w.image} alt={w.name} class="w-full h-full" /></div>
+          <div class="photo aspect-[4/3]"><Img src={w.image} alt={w.alt} /></div>
           <p class="font-en text-xs font-semibold tracking-[.15em] mt-4 pt-3 border-t border-ink">{w.category}　/　{w.year}</p>
           <p class="font-serif font-semibold text-xl mt-1 flex flex-wrap gap-x-2"><Phrases text={w.name.split(' ')} /></p>
           <p class="text-sm">{w.area}</p>
         </li>
       ))}
     </ul>
+    <p class="mt-6 text-sm">{works.photoNote}</p>
   </div></section>
   <CTASection />
   <script>

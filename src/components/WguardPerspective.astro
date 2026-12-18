@@ -1,0 +1,47 @@
+---
+import drawing from '../../public/images/wguard-perspective.svg?raw';
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+<figure class:list={['perspective', { compact }]}>
+  <div class="drawing" set:html={drawing} />
+  <figcaption class="text-ink">
+    {!compact && (
+      <ol class="legend text-sm">
+        <li>上部パネル固定金物</li>
+        <li>耐火パネル（Wguard）</li>
+        <li>下部パネル固定金物</li>
+        <li>パネル～パネル勘合部</li>
+        <li>表面材（鋼板）</li>
+        <li>芯材（ロックウール）</li>
+      </ol>
+    )}
+    <span class="block mt-2 text-xs text-center">図面をもとに作成したイメージ図</span>
+  </figcaption>
+</figure>
+<style>
+  .perspective { container-type: inline-size; }
+  .drawing { overflow: hidden; }
+  .drawing :global(svg) { display: block; width: 100%; }
+  .legend, .compact :global(.wg-notes), .compact :global(.wg-level) { display: none; }
+  .compact { display: flex; flex-direction: column; aspect-ratio: 4/3; }
+  .compact .drawing { flex: 1; min-height: 0; }
+  .compact :global(svg) { height: 100%; }
+  @container (max-width: 650px) {
+    .perspective:not(.compact) .drawing :global(svg) { width: 150%; margin-left: -25%; }
+    .drawing :global(.wg-labels) { display: none; }
+    .drawing :global(.wg-keys) { display: inline; }
+    .legend {
+      display: grid;
+      list-style: decimal inside;
+      line-height: 1.9;
+      padding-block: .75rem;
+      border-block: 1px solid #12171e;
+      margin-top: 1rem;
+    }
+    .legend li::marker { color: #9a3b26; font-weight: 700; }
+  }
+  @container (min-width: 21.5rem) and (max-width: 650px) {
+    .legend { grid-template: repeat(3, auto) / 1fr 1fr; grid-auto-flow: column; }
+  }
+</style>

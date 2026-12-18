@@ -40,7 +40,7 @@ const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-4 border-b border-ink/20';
   <section class="sec on-dark"><div class="wrap">
     <p class="label"><span class="num">04</span><span class="bar"></span>NUMBERS</p>
     <h2 class="h2">数字で見る池内商店</h2>
-    <ul class="mt-10 grid gap-8 md:grid-cols-3">
+    <ul class="mt-10 grid gap-8 md:grid-cols-2">
       {recruit.numbers.filter((n) => n.value).map((n) => <li class="border-t border-white pt-4"><p class="text-sm">{n.label}</p><p class="font-serif font-semibold text-4xl mt-1">{n.value}</p></li>)}
     </ul>
   </div></section>

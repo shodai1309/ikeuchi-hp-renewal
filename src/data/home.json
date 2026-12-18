@@ -1,9 +1,9 @@
 {
   "hero": {
-    "eyebrow": "EST. 1895 — HIMEJI / TOKYO / NISHINOMIYA",
-    "copy": ["明治28年創業。", "耐火と断熱、", "屋根から設備まで。"],
-    "lead": ["耐火パネル「Wguard」と", "断熱パネル「e-Panel」。", "池内商店が提案から製作、", "施工まで一貫して担います。"],
-    "image": "images/ref/hero-exterior.jpg",
+    "eyebrow": "パネルのメーカー・施工会社",
+    "copy": ["パネルの製造から、", "施工まで一貫して。"],
+    "lead": ["耐火パネル「Wguard」と", "断熱パネル「e-Panel」。", "施工図の作成、", "材料の製造から施工完了まで、", "一括して管理します。"],
+    "image": "images/ref/hero-warehouse.jpg",
     "cta": [
       { "label": "製品を見る", "href": "panel/" },
       { "label": "図面・カタログDL", "href": "downloads/" }
@@ -12,7 +12,7 @@
   "panelLead": "倉庫や工場の延焼を防ぐWguard。高い断熱性で室温を保つe-Panel。",
   "engineering": {
     "headline": "耐火間仕切壁を、ロボットで施工。",
-    "lead": "専用の建込ロボット「e-robot」が、大型のWguardを持ち上げ、壁面に沿って立て込みます。原則として仮設足場が不要になり、工期を短縮できます。"
+    "lead": ["専用の建込ロボット「e-robot」が、", "大型のWguardを持ち上げ、", "壁面に沿って立て込みます。", "原則として仮設足場が不要になり、", "工期を短縮できます。"]
   },
-  "recruitLead": "屋根・瓦からパネル工法まで。ものづくりの現場で働く仲間を迎えます。"
+  "recruitLead": "パネルをつくる工場と、壁を仕上げる施工現場で働く仲間を迎えます。"
 }

@@ -1,10 +1,9 @@
 {
   "name": "株式会社池内商店",
   "shortName": "池内商店",
-  "tagline": "耐火・断熱パネル、屋根・板金工事、ミーレ家電",
-  "description": "明治28年創業、兵庫県姫路市の株式会社池内商店。耐火間仕切壁に使う耐火パネル「Wguard」と、温度管理に役立つ断熱パネル「e-Panel」を提案・製作・施工します。屋根・板金工事、ミーレ家電の販売も手がけています。",
+  "tagline": "耐火パネル・断熱パネルの製造と施工",
+  "description": "兵庫県姫路市の株式会社池内商店は、耐火パネル「Wguard」と断熱パネル「e-Panel」のメーカー・施工会社です。施工図の作成、材料の製造から施工完了まで、一括して管理します。",
   "previewNotice": "※本サイトはリニューアル確認用プレビューです（検索エンジン非公開）",
-  "ogImage": "images/ref/hero-exterior.jpg",
-  "logoText": "株式会社 池内商店",
-  "est": "EST. 1895"
+  "ogImage": "images/ref/hero-warehouse.jpg",
+  "logoText": "株式会社 池内商店"
 }

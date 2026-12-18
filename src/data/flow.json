@@ -4,7 +4,7 @@
     { "title": "契約", "body": "お見積り・ご契約。" },
     { "title": "施工図承認", "body": "施工図をご確認いただき承認。" },
     { "title": "パネル製作", "body": "色決定後、約1〜1.5か月。" },
-    { "title": "施工", "body": "専用設備で安全・高効率に施工。" }
+    { "title": "施工", "body": "専用機械を使ってパネルを施工します。" }
   ],
   "robot": {
     "unit": { "src": "images/ref/e-robot-unit-landscape-04.jpg", "alt": "池内商店のロゴが入った建込ロボット e-robot" },

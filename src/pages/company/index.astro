@@ -18,7 +18,8 @@ const rows: [string, string][] = [
 const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-5 border-b border-ink/20';
 ---
 <BaseLayout title="会社概要">
-  <PageHeader en="COMPANY" title="会社概要" image="images/ref/panel-factory.jpg" lead="明治28年6月創業。屋根・板金工事から、耐火・断熱パネルの施工、ミーレ家電の販売まで。"
+  <PageHeader en="COMPANY" title="会社概要" image="images/ref/factory-production-line.jpg"
+    lead={['兵庫県姫路市に本社を置き、', '耐火パネルと断熱パネルの', '製造から施工までを手がけています。']}
     crumbs={[{ label: '会社概要' }]} />
   <section class="sec"><div class="wrap">
     <p class="label"><span class="num">01</span><span class="bar"></span>OUTLINE</p>
@@ -51,7 +52,7 @@ const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-5 border-b border-ink/20';
       <h2 class="h2">{production.headline}</h2>
       <p class="lead"><Phrases text={production.body} /></p>
     </div>
-    <div class="photo md:col-span-6 aspect-[16/10]"><Img src="images/ref/panel-factory.jpg" alt="パネル生産" class="w-full h-full" /></div>
+    <div class="photo md:col-span-6 aspect-[16/10]"><Img src="images/ref/factory-rockwool-stack.jpg" alt="工場で積み上げたロックウール芯材" /></div>
   </div></section>
   <section class="sec on-paper"><div class="wrap">
     <p class="label"><span class="num">04</span><span class="bar"></span>HISTORY</p>

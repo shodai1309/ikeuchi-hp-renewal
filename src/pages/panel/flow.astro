@@ -9,7 +9,7 @@ import { flow } from '../../lib/content';
 <BaseLayout title="施工までの流れ" description="耐火・断熱パネルの提案から製作、施工までの流れと、耐火パネル「Wguard」の建込ロボット「e-robot」をご紹介します。">
   <PageHeader en="FLOW / ENGINEERING" title="施工までの流れ" lead="耐火・断熱パネルの提案から、製作・施工まで一貫して担います。"
     crumbs={[{ label: '耐火・断熱パネル', href: 'panel/' }, { label: '施工までの流れ' }]}>
-    <Img slot="photo" {...flow.robot.unit} width={2364} height={1773} class="w-full h-auto" eager />
+    <Img slot="photo" {...flow.robot.unit} class="w-full h-auto" eager />
   </PageHeader>
   <section class="sec"><div class="wrap">
     <p class="label"><span class="num">01</span><span class="bar"></span>STEPS</p>
@@ -27,7 +27,7 @@ import { flow } from '../../lib/content';
   <section class="sec on-dark"><div class="wrap grid gap-10 md:grid-cols-2 md:items-center">
     <div>
       <p class="label"><span class="num">02</span><span class="bar"></span>EQUIPMENT</p>
-      <h2 class="h2">施工を支える設備</h2>
+      <h2 class="h2">施工を支える機械</h2>
       {flow.equipment.map((e) => (
         <article class="mt-8 pt-4 border-t border-white">
           <h3 class="font-en font-bold text-2xl">{e.name}</h3>

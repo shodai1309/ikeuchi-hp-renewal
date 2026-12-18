@@ -3,7 +3,7 @@
   "name": "Wguard",
   "kind": "fire",
   "summary": "1時間耐火構造認定を受けた、耐火間仕切壁用のパネルです。",
-  "image": "images/ref/panel-interior-1.jpg",
+  "image": "images/ref/panel-wall-detail.jpg",
   "features": [
     "倉庫業法に対応した仕様（2,500 N/m²）",
     "帯電防止鋼板や抗菌鋼板を選択可能",
@@ -12,11 +12,11 @@
   "specs": [
     {
       "label": "芯材",
-      "value": "ロックウール保温板（密度 150 kg/m³）"
+      "value": "ロックウール保温板"
     },
     {
       "label": "厚さ",
-      "value": "85 mm または 100 mm 以上"
+      "value": "85 mm 以上"
     },
     {
       "label": "重量",

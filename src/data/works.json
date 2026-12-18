@@ -1,11 +1,12 @@
 {
   "_pending": "最新の施工実績表の提供後に差し替え。",
+  "photoNote": "写真は施工イメージです。",
   "items": [
-    { "id": "w1", "category": "Wguard", "name": "食品工場 耐火間仕切壁工事", "area": "兵庫県", "year": "2018", "image": "images/ref/panel-warehouse-1.jpg" },
-    { "id": "w2", "category": "内装", "name": "物流倉庫 冷蔵室パネル工事", "area": "大阪府", "year": "2017", "image": "images/ref/panel-warehouse-2.jpg" },
-    { "id": "w3", "category": "外装", "name": "事務所棟 外壁パネル工事", "area": "東京都", "year": "2016", "image": "images/ref/hero-exterior.jpg" },
-    { "id": "w4", "category": "瓦工事", "name": "寺院 瓦葺き替え工事", "area": "兵庫県", "year": "2012", "image": "images/ref/roof-kawara-2.jpg" },
-    { "id": "w5", "category": "Wguard", "name": "クリーンルーム 耐火間仕切壁工事", "area": "兵庫県", "year": "2018", "image": "images/ref/wguard-site.jpg" },
-    { "id": "w6", "category": "外装", "name": "工場 外壁・屋根パネル工事", "area": "福島県", "year": "2015", "image": "images/ref/panel-exterior-wall.jpg" }
+    { "id": "w1", "category": "Wguard", "name": "食品工場 耐火間仕切壁工事", "area": "兵庫県", "year": "2018", "image": "images/ref/panel-wall-detail.jpg", "alt": "白いパネル壁と梁" },
+    { "id": "w2", "category": "内装", "name": "物流倉庫 冷蔵室パネル工事", "area": "大阪府", "year": "2017", "image": "images/ref/warehouse-shutter.jpg", "alt": "物流倉庫の通路とパネル壁" },
+    { "id": "w5", "category": "Wguard", "name": "クリーンルーム 耐火間仕切壁工事", "area": "兵庫県", "year": "2018", "image": "images/ref/panel-wall-clean.jpg", "alt": "白いパネルで区画した室内" },
+    { "id": "w3", "category": "外装", "name": "事務所棟 外壁パネル工事", "area": "東京都", "year": "2016", "image": "images/ref/hero-exterior-2.jpg", "alt": "窓に沿って施工した外壁パネル" },
+    { "id": "w4", "category": "瓦工事", "name": "寺院 瓦葺き替え工事", "area": "兵庫県", "year": "2012", "image": "images/ref/roof-kawara-2.jpg", "alt": "和瓦の屋根" },
+    { "id": "w6", "category": "外装", "name": "工場 外壁・屋根パネル工事", "area": "福島県", "year": "2015", "image": "images/ref/panel-exterior-wall.jpg", "alt": "工場の外壁パネル" }
   ]
 }

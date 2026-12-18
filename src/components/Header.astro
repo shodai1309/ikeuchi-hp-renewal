@@ -6,7 +6,6 @@ import { withBase } from '../lib/url';
   <div class="wrap flex items-center justify-between gap-4 h-16">
     <a href={withBase('')} class="flex flex-col leading-none shrink-0 whitespace-nowrap" aria-label={`${site.name} トップへ`}>
       <span class="font-serif font-bold text-lg md:text-xl tracking-tight">{site.logoText}</span>
-      <span class="font-en text-[.625rem] font-semibold tracking-[.3em] mt-1.5">{site.est}</span>
     </a>
     <nav aria-label="グローバルナビ" class="hidden lg:flex items-center gap-8 text-[.9rem] font-medium">
       {navigation.global.map((n) => <a href={withBase(n.href)} class="py-1 border-b border-transparent hover:border-accent">{n.label}</a>)}
