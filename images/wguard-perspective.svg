@@ -1,112 +1,159 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" role="img"
-  aria-label="耐火パネル（Wguard）のRC納まり。鋼板でロックウールを挟んだ2枚のパネルを縦目地でつなぎ、上下に充填材を入れ、L形金物と留付材で固定した壁のパース図。">
+  aria-label="耐火パネル（Wguard）のRC納まり。上下の充填材と両面のL形金物、上2列・下1列の留付材、鋼板でロックウールを挟んだ小口、鋼板の折り返しとボードでつなぐパネル勘合部。">
   <defs>
-    <linearGradient id="wg-steel" x1="0" y1="1" x2="1" y2="0">
-      <stop stop-color="#E5E8EB"/>
-      <stop offset=".55" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#F1F3F4"/>
+    <linearGradient id="wg-steel" x1="0" y1="0" x2="1" y2=".35">
+      <stop stop-color="#E3E8EC"/>
+      <stop offset=".48" stop-color="#F5F7F8"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
     </linearGradient>
-    <pattern id="wg-rc" width="43" height="29" patternUnits="userSpaceOnUse">
-      <rect width="43" height="29" fill="#F1F2F3"/>
-      <path fill="#C7CBD0" d="M8 6l4 1-3 2zM26 19l2-2 1 4zM38 4l2-1v2zM15 24h2v2z"/>
+    <linearGradient id="wg-angle" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ADB9C4"/>
+      <stop offset=".52" stop-color="#CFD7DE"/>
+      <stop offset="1" stop-color="#A4B1BD"/>
+    </linearGradient>
+    <pattern id="wg-rc" width="41" height="29" patternUnits="userSpaceOnUse">
+      <path fill="#939EA8" d="M6 6l4-1-2 3zM22 21l2-3 1 4zM37 5l2-1v2zM8 26h2v1z"/>
     </pattern>
-    <pattern id="wg-fill" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect width="6" height="6" fill="#FFFFFF"/>
-      <path d="M-1 1l2-2M0 6l6-6M5 7l2-2" stroke="#12171E"/>
+    <pattern id="wg-fill" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="#D7ECF0"/>
+      <path d="M-1 1l2-2M0 5l5-5M4 6l2-2" stroke="#253340" stroke-width="1"/>
     </pattern>
-    <pattern id="wg-core" x="3" width="36" height="20" patternUnits="userSpaceOnUse">
-      <rect width="36" height="20" fill="#F1F3F4"/>
-      <path d="M18 0C42 7 42 13 18 20M18 0C-6 7-6 13 18 20"
-        fill="none" stroke="#12171E" stroke-width="1.25"/>
+    <pattern id="wg-core" x="773" width="20" height="12" patternUnits="userSpaceOnUse">
+      <rect width="20" height="12" fill="#FFFAED"/>
+      <path d="M10 0C23 4 23 8 10 12M10 0C-3 4-3 8 10 12"
+        fill="none" stroke="#29333D" stroke-width="1.15"/>
     </pattern>
-    <g id="wg-screw" fill="#FFFFFF" stroke="#12171E" stroke-width="1.4">
-      <circle r="4.2"/>
-      <path d="M-2 0h4M0-2v4"/>
+    <g id="wg-screw" stroke="#12171E" stroke-width="1.5" fill="#FFFFFF">
+      <ellipse rx="4.4" ry="4.8" fill="#63707C"/>
+      <path d="M-1-4l3.3 2v4L-1 4l-3.3-2v-4Z"/>
     </g>
-    <g id="wg-row">
-      <use href="#wg-screw" x="25"/><use href="#wg-screw" x="76"/>
-      <use href="#wg-screw" x="127"/><use href="#wg-screw" x="178"/>
-      <use href="#wg-screw" x="232"/><use href="#wg-screw" x="283"/>
-      <use href="#wg-screw" x="334"/><use href="#wg-screw" x="385"/>
+    <g id="wg-anchor" stroke="#12171E" stroke-width="1.4">
+      <ellipse rx="5" ry="2.8" fill="#657381"/>
+      <path d="M-4 0v3l4 2 4-2V0L0 1.5Z" fill="#FFFFFF"/>
+      <path d="M0 1.5V5"/>
     </g>
-    <g id="wg-anchor" stroke="#12171E" stroke-width="1.25" fill="#FFFFFF">
-      <path d="M-5 0v-3h10v3q-5 4-10 0Z"/>
-      <ellipse cy="-3" rx="5" ry="2.5"/>
+
+    <!-- スラブ下面と床面は同じ視点から上下対称に投影。水平脚の中央にアンカー。 -->
+    <path id="wg-plane" d="M320 134L778 25 855 95 440 174Z"/>
+    <path id="wg-rear" d="M425.6 155.2L794 80l10.2 8.4L440.6 160.4Z" fill="#758492"/>
+    <g id="wg-returns" stroke="#12171E" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M377.2 138.1L760.2 52.3 772 62 394 144Z" fill="#758492"/>
+      <path d="M377.2 138.1L760.2 52.3v2L377.2 140Z" fill="#E7EDF1"/>
+      <use href="#wg-anchor" x="424" y="134"/>
+      <use href="#wg-anchor" x="507" y="116"/>
+      <use href="#wg-anchor" x="601" y="95"/>
+      <use href="#wg-anchor" x="707" y="72"/>
     </g>
-    <g id="wg-anchors">
-      <use href="#wg-anchor" x="50"/><use href="#wg-anchor" x="153"/>
-      <use href="#wg-anchor" x="257"/><use href="#wg-anchor" x="360"/>
+
+    <!-- 勘合部の水平断面。表裏の鋼板は同じ断面を反転して使用。 -->
+    <clipPath id="wg-detail"><circle r="88"/></clipPath>
+    <pattern id="wg-wool" width="30" height="104" y="-52" patternUnits="userSpaceOnUse">
+      <rect width="30" height="104" fill="#FFFAED"/>
+      <path d="M0 52C6 26 4 1 15 1S24 26 30 52M0 52c6 26 4 51 15 51s9-25 15-51"
+        fill="none" stroke="#38434D" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="wg-board" width="11" height="11" patternUnits="userSpaceOnUse">
+      <rect width="11" height="11" fill="#E4E9EE"/>
+      <path d="M3 5.5h5M5.5 3v5" stroke="#12171E" stroke-width="1.4"/>
+    </pattern>
+    <g id="wg-fold" fill="none" stroke="#12171E">
+      <path d="M-32-56H8v15h-31q-9 0-9-11Z" fill="#FFFFFF" stroke="none"/>
+      <path d="M-1-42h9v31h-9ZM-1-36h9m-9 6h9m-9 6h9m-9 6h9" fill="#D7ECF0" stroke-width="1.4"/>
+      <path d="M-94-56h58q4 0 4 4 0 11 9 11H3" stroke-width="2.6"/>
+      <path d="M94-56H-22a5 5 0 0 0 0 10H5q3 0 3 3v2" stroke-width="2.6"/>
     </g>
   </defs>
+
   <rect width="1200" height="880" fill="#FFFFFF"/>
-  <g stroke="#12171E" stroke-width="2" stroke-linejoin="round">
-    <!-- RC床と、奥側の固定金物 -->
-    <path d="M296 673l478 143.5v36L296 709Z" fill="#E4E7EA"/>
-    <path d="M774 816.5l142-74v36l-142 74Z" fill="#CED3D8"/>
-    <path d="M296 673l142-74 478 143.5-142 74Z" fill="url(#wg-rc)"/>
-    <g transform="matrix(1 .3 0 1 422 632)">
-      <path d="M0-3l21-17.2h410L410-3Z" fill="#D8DDE1"/>
-      <use href="#wg-anchors" x="11" y="-12"/>
+  <g stroke="#12171E" stroke-linejoin="round" stroke-width="2">
+    <!-- RC上部は下面、床は上面のみを見せる。 -->
+    <use href="#wg-plane" fill="#E1E6EA" stroke="none"/>
+    <use href="#wg-plane" fill="url(#wg-rc)"/>
+    <use href="#wg-rear"/>
+    <g transform="translate(0 880) scale(1 -1)">
+      <use href="#wg-plane" fill="#F3F5F6" stroke="none"/>
+      <use href="#wg-plane" fill="url(#wg-rc)"/>
+      <use href="#wg-rear"/>
     </g>
 
-    <!-- 鋼板の表面とパネル～パネル勘合部 -->
-    <g transform="matrix(1 .3 0 1 380 124)">
-      <rect y="14" width="410" height="509" fill="url(#wg-steel)"/>
-      <path d="M201 74v434m8 0V74" stroke-width="1"/>
-      <path d="M205 74v434" stroke="#9A3B26" stroke-width="4"/>
-      <!-- RC上部は留付材を2列、下部は1列で表現 -->
-      <rect width="410" height="74" fill="#D3D9DE"/>
-      <use href="#wg-row" y="42"/>
-      <use href="#wg-row" y="63"/>
-      <path d="M0 508h410v22H0Z" fill="#D3D9DE"/>
-      <use href="#wg-row" y="518"/>
-      <path d="M0 527h410l-21 17.2H-21Z" fill="#E8EBED"/>
-      <path d="M-21 544.2h410v3H-21Z" fill="#CED3D8"/>
-      <use href="#wg-anchors" x="-11" y="537"/>
+    <!-- 右手前の小口。薄い前後の鋼板の間を芯材と上下の充填材で満たす。 -->
+    <path d="M772 62l22 18v720l-22 18Z" fill="#F8FAFB"/>
+    <path d="M773 73l20 16v707l-20 16Z" fill="url(#wg-core)" stroke-width="1"/>
+    <path d="M772 62l22 18v10l-22-18ZM772 818l22-18v-5l-22 18Z"
+      fill="url(#wg-fill)" stroke-width="1.2"/>
+
+    <!-- 2枚の鋼板面と、折り返しのある縦目地。 -->
+    <path d="M394 152l378-80v742L394 733Z" fill="url(#wg-steel)"/>
+    <path d="M557.5 149h5v615h-5Z" fill="#D3DAE0" stroke="none"/>
+    <path d="M557.5 149v615m5 0V149" fill="none" stroke-width="1"/>
+    <path d="M560 149v615"/>
+
+    <!-- 上部L形金物。見付けの下寄りに千鳥の2列。 -->
+    <path d="M392 144l378-82v60l-378 69Z" fill="url(#wg-angle)"/>
+    <use href="#wg-returns"/>
+    <path d="M760 52l12 10v60h-2V63l-10-8ZM794 80l11 9v2l-9-7v54h-2Z"
+      fill="#E5EBF0" stroke-width="1.5"/>
+    <g>
+      <use href="#wg-screw" x="403" y="169"/><use href="#wg-screw" x="442" y="161"/>
+      <use href="#wg-screw" x="483" y="153"/><use href="#wg-screw" x="526" y="145"/>
+      <use href="#wg-screw" x="572" y="135"/><use href="#wg-screw" x="621" y="126"/>
+      <use href="#wg-screw" x="673" y="116"/><use href="#wg-screw" x="729" y="105"/>
+    </g>
+    <g>
+      <use href="#wg-screw" x="420" y="179"/><use href="#wg-screw" x="459" y="172"/>
+      <use href="#wg-screw" x="501" y="164"/><use href="#wg-screw" x="546" y="155"/>
+      <use href="#wg-screw" x="593" y="146"/><use href="#wg-screw" x="643" y="137"/>
+      <use href="#wg-screw" x="697" y="127"/><use href="#wg-screw" x="754" y="116"/>
     </g>
 
-    <!-- 小口の切断面。前後の表面材、芯材、上下の充填材とL形金物 -->
-    <g transform="matrix(1 -.52 0 1 790 247)" stroke-width="1.6">
-      <rect width="42" height="14" fill="url(#wg-fill)"/>
-      <rect y="523" width="42" height="7" fill="url(#wg-fill)"/>
-      <rect x="3" y="14" width="36" height="509" fill="url(#wg-core)"/>
-      <path d="M3 14H0v509h3Zm36 0h3v509h-3Z" fill="#FFFFFF"/>
-      <path d="M-21 0H0v74h-3V3h-18ZM63 0H42v74h3V3h18Z" fill="#FFFFFF"/>
-      <path d="M-21 530H0v-22h-3v19h-18ZM63 530H42v-22h3v19h18Z" fill="#FFFFFF"/>
+    <!-- 下部L形金物。床上の水平脚と、立ち上がり中央の1列。 -->
+    <path d="M392 723l378 78v17l-378-82Z" fill="url(#wg-angle)"/>
+    <use href="#wg-returns" transform="translate(0 880) scale(1 -1)"/>
+    <path d="M760 828l12-10v-17h-2v16l-10 8ZM794 800l11-9v-2l-9 7v-12h-2Z"
+      fill="#E5EBF0" stroke-width="1.5"/>
+    <g>
+      <use href="#wg-screw" x="411" y="734"/><use href="#wg-screw" x="450" y="742"/>
+      <use href="#wg-screw" x="492" y="751"/><use href="#wg-screw" x="536" y="761"/>
+      <use href="#wg-screw" x="582" y="770"/><use href="#wg-screw" x="632" y="781"/>
+      <use href="#wg-screw" x="685" y="792"/><use href="#wg-screw" x="741" y="804"/>
     </g>
-
-    <!-- RC上部躯体 -->
-    <path d="M329 126l440 132v-38L329 88Z" fill="#E4E7EA"/>
-    <path d="M769 258l109-57v-38l-109 57Z" fill="#CED3D8"/>
-    <path d="M329 88l109-57 440 132-109 57Z" fill="url(#wg-rc)"/>
-    <path d="M329 126l440 132" stroke-width="3"/>
   </g>
 
   <g fill="#12171E" font-family="'Noto Sans JP','Yu Gothic',Meiryo,sans-serif" font-size="26" font-weight="600">
     <g class="wg-level">
-      <path d="M916 742.5h78m-36-16h18l-9 16Z" fill="none" stroke="#12171E" stroke-width="2"/>
-      <text x="967" y="716" text-anchor="middle">FL</text>
+      <path d="M855 785h122m-46-16h18l-9 16Z" fill="none" stroke="#12171E" stroke-width="2"/>
+      <text x="940" y="758" text-anchor="middle">FL</text>
     </g>
     <g class="wg-notes">
-      <path d="M482 207l-133 47h-90M467 402l-126 32h-82M432 658l-107-80h-66
-        M585 373l290-54h43M756 483l119-28h43M811 563l64 42h43"
-        fill="none" stroke="#12171E" stroke-width="1.8"/>
-      <g fill="#9A3B26" stroke="#FFFFFF" stroke-width="2">
-        <circle cx="482" cy="207" r="6.5"/><circle cx="467" cy="402" r="6.5"/>
-        <circle cx="432" cy="658" r="6.5"/><circle cx="585" cy="373" r="6.5"/>
-        <circle cx="756" cy="483" r="6.5"/><circle cx="811" cy="563" r="6.5"/>
+      <path d="M467 153L331 263h-74M482 408l-151 44h-74M522 757L331 641h-74
+        M560 345L810 298M874 214l42-26h40M771 487l102-35h62M783 585l90 56h62"
+        fill="none" stroke="#12171E" stroke-width="2" stroke-linejoin="round"/>
+      <g fill="#12171E" stroke="#FFFFFF" stroke-width="2">
+        <circle cx="467" cy="153" r="6.5"/><circle cx="482" cy="408" r="6.5"/>
+        <circle cx="522" cy="757" r="6.5"/><circle cx="560" cy="345" r="6.5"/>
+        <circle cx="771" cy="487" r="6.5"/><circle cx="783" cy="585" r="6.5"/>
+      </g>
+      <g transform="translate(898 298)" stroke="#12171E" stroke-width="2">
+        <g clip-path="url(#wg-detail)">
+          <circle r="88" fill="#FFFFFF" stroke="none"/>
+          <path d="M-94-52H94V52H-94Z" fill="url(#wg-wool)" stroke="none"/>
+          <use href="#wg-fold"/>
+          <use href="#wg-fold" transform="scale(1 -1)"/>
+          <rect x="-33" y="-11" width="66" height="22" fill="url(#wg-board)"/>
+        </g>
+        <circle r="88" fill="none"/>
       </g>
       <g class="wg-labels">
-        <text x="34" y="239">上部パネル固定金物</text>
-        <text x="34" y="419">耐火パネル（Wguard）</text>
-        <text x="34" y="563">下部パネル固定金物</text>
-        <text x="893" y="304">パネル～パネル勘合部</text>
-        <text x="893" y="440">表面材（鋼板）</text>
-        <text x="893" y="590">芯材（ロックウール）</text>
+        <text x="34" y="248">上部パネル固定金物</text>
+        <text x="34" y="437">耐火パネル（Wguard）</text>
+        <text x="34" y="626">下部パネル固定金物</text>
+        <text x="889" y="173">パネル～パネル勘合部</text>
+        <text x="889" y="437">表面材（鋼板）</text>
+        <text x="889" y="626">芯材（ロックウール）</text>
       </g>
       <g class="wg-keys" display="none" text-anchor="middle" font-size="38">
-        <text x="286" y="238">1</text><text x="286" y="418">2</text><text x="286" y="562">3</text>
-        <text x="909" y="303">4</text><text x="909" y="439">5</text><text x="909" y="589">6</text>
+        <text x="286" y="248">1</text><text x="286" y="437">2</text><text x="286" y="626">3</text>
+        <text x="936" y="173">4</text><text x="915" y="437">5</text><text x="915" y="626">6</text>
       </g>
     </g>
   </g>
