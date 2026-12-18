@@ -1,11 +1,18 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/PageHero.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import { news } from '../../lib/content';
 ---
-<BaseLayout title="お知らせ" crumbs={[{ label: 'お知らせ' }]}>
-  <PageHero title="お知らせ" />
-  <section class="section"><div class="wrap">
-    <ul class="space-y-3">{news.items.map((n) => <li class="card"><time class="font-bold">{n.date}</time><p class="text-lg font-extrabold">{n.title}</p><p>{n.body}</p></li>)}</ul>
+<BaseLayout title="お知らせ">
+  <PageHeader en="NEWS" title="お知らせ" crumbs={[{ label: 'お知らせ' }]} />
+  <section class="sec"><div class="wrap max-w-4xl">
+    <ul class="border-t border-ink">
+      {news.items.map((n) => (
+        <li class="grid md:grid-cols-12 gap-2 md:gap-8 py-6 border-b border-ink/20">
+          <time class="md:col-span-3 font-en font-semibold" datetime={n.date}>{n.date.replaceAll('-', '.')}</time>
+          <div class="md:col-span-9"><p class="font-serif font-semibold text-lg">{n.title}</p><p class="mt-1">{n.body}</p></div>
+        </li>
+      ))}
+    </ul>
   </div></section>
 </BaseLayout>

@@ -1,20 +1,27 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/PageHero.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import CTASection from '../../components/CTASection.astro';
 import Img from '../../components/Img.astro';
 import { miele } from '../../lib/content';
 ---
-<BaseLayout title="ミーレ" crumbs={[{ label: 'ミーレ' }]}>
-  <PageHero title={miele.headline} lead={miele.summary} />
-  <section class="section"><div class="wrap grid gap-8 md:grid-cols-2">
-    <Img src={miele.image} alt="ミーレ 仮画像" class="w-full h-auto border-2 border-navy" />
-    <div>
+<BaseLayout title="ミーレ">
+  <PageHeader en="MIELE" title={miele.headline} image={miele.image} lead={miele.summary} crumbs={[{ label: 'ミーレ' }]} />
+  <section class="sec"><div class="wrap grid gap-12 md:grid-cols-12">
+    <div class="md:col-span-7 grid grid-cols-2 gap-4">
+      <div class="photo col-span-2 aspect-[16/9]"><Img src={miele.images[0]} alt="ミーレ キッチン" class="w-full h-full" /></div>
+      <div class="photo col-span-2 aspect-[16/9]"><Img src={miele.images[1]} alt="ミーレ ディテール" class="w-full h-full" /></div>
+    </div>
+    <div class="md:col-span-5">
+      <p class="label"><span class="num">01</span><span class="bar"></span>CATEGORY</p>
       <h2 class="h2">取扱カテゴリ</h2>
-      <ul class="grid gap-2 mb-6">{miele.categories.map((c) => <li class="card font-extrabold">{c.name}</li>)}</ul>
+      <ul class="mt-6 border-t border-ink">
+        {miele.categories.map((c, i) => <li class="flex gap-4 py-4 border-b border-ink/20"><span class="font-en font-semibold text-accent">{String(i + 1).padStart(2, '0')}</span><span class="font-serif font-semibold text-lg">{c.name}</span></li>)}
+      </ul>
+      <p class="label mt-12"><span class="num">02</span><span class="bar"></span>CONTACT</p>
       <h2 class="h2">ご連絡先</h2>
-      <p>{miele.audience}<br />TEL <a href={`tel:${miele.tel}`}>{miele.tel}</a></p>
-      <p class="mt-4"><a class="btn btn-primary" href={miele.instagram} rel="noopener noreferrer" target="_blank">公式Instagram</a></p>
+      <p class="mt-4">{miele.audience}<br />TEL <a class="underline underline-offset-4" href={`tel:${miele.tel}`}>{miele.tel}</a></p>
+      <a class="btn arrow mt-6" href={miele.instagram} rel="noopener noreferrer" target="_blank">公式 Instagram</a>
     </div>
   </div></section>
   <CTASection />

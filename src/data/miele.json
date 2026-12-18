@@ -4,7 +4,8 @@
   "audience": "西宮支店（法人向け商品販売のみ）",
   "tel": "0798-56-9662",
   "instagram": "https://www.instagram.com/miele_ikeuchi/",
-  "image": "images/placeholders/miele.svg",
+  "image": "images/ref/miele-kitchen-dark.jpg",
+  "images": ["images/ref/miele-kitchen-bright.jpg", "images/ref/miele-detail.jpg"],
   "categories": [
     {
       "id": "dishwashers",

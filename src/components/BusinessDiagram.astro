@@ -1,17 +1,58 @@
 ---
 import { businesses } from '../lib/content';
-import { withBase } from '../lib/url';
-import Icon from './Icon.astro';
+const tiles = [90, 105, 120, 135, 150].map((y) => {
+  const half = (210 * (y - 60)) / 90;
+  return { y: y - 15, x1: 300 - half, x2: 300 + half };
+});
 ---
-<ul class="grid gap-4 md:grid-cols-3">
-  {businesses.items.map((b) => (
-    <li>
-      <a href={withBase(b.href)} class="card block h-full text-center no-underline hover:bg-tint" style="color:#0b1220">
-        <span class="inline-flex" style="color:#0b1b3a"><Icon name={b.icon} class="w-16 h-16" /></span>
-        <span class="block text-2xl font-extrabold mt-2">{b.title}</span>
-        <span class="block font-bold">{b.subtitle}</span>
-        <span class="block mt-2">{b.line}</span>
-      </a>
-    </li>
-  ))}
-</ul>
+<figure class="grid gap-8 md:grid-cols-12 md:items-center border border-ink bg-white p-5 md:p-10">
+  <svg viewBox="0 0 600 380" role="img" aria-label="建物の断面図。屋根・瓦・板金、外装・断熱パネル、住設（ミーレ）を1社で担う構造を示す" class="md:col-span-7 w-full h-auto">
+    <defs>
+      <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <line x1="0" y1="0" x2="0" y2="8" stroke="#12171E" stroke-width="1" />
+      </pattern>
+    </defs>
+    <!-- ground -->
+    <line x1="20" y1="320" x2="580" y2="320" stroke="#12171E" stroke-width="2.5" />
+    <line x1="20" y1="328" x2="580" y2="328" stroke="#12171E" stroke-width="1" />
+    <!-- wall (panel) -->
+    <path d="M110 150H490V320H110Z M134 160V320H466V160Z" fill="url(#hatch)" stroke="#12171E" stroke-width="2" fill-rule="evenodd" />
+    <!-- roof -->
+    <polygon points="90,150 300,60 510,150" fill="#FFFFFF" stroke="#12171E" stroke-width="2.5" />
+    {tiles.map((t) => <line x1={t.x1 + 14} y1={t.y + 15} x2={t.x2 - 14} y2={t.y + 15} stroke="#9A3B26" stroke-width="1.5" />)}
+    <line x1="300" y1="60" x2="300" y2="150" stroke="#12171E" stroke-width="1" stroke-dasharray="6 5" />
+    <!-- interior: kitchen / appliances -->
+    <rect x="160" y="270" width="170" height="50" fill="#FFFFFF" stroke="#12171E" stroke-width="2" />
+    <line x1="215" y1="270" x2="215" y2="320" stroke="#12171E" stroke-width="1.5" />
+    <line x1="275" y1="270" x2="275" y2="320" stroke="#12171E" stroke-width="1.5" />
+    <rect x="160" y="196" width="170" height="38" fill="#FFFFFF" stroke="#12171E" stroke-width="2" />
+    <polygon points="195,196 295,196 280,176 210,176" fill="#FFFFFF" stroke="#12171E" stroke-width="2" />
+    <rect x="360" y="262" width="76" height="58" fill="#FFFFFF" stroke="#12171E" stroke-width="2" />
+    <circle cx="398" cy="293" r="19" fill="#FFFFFF" stroke="#12171E" stroke-width="2" />
+    <circle cx="398" cy="293" r="9" fill="none" stroke="#9A3B26" stroke-width="2" />
+    <!-- dimension -->
+    <line x1="110" y1="352" x2="490" y2="352" stroke="#12171E" stroke-width="1" />
+    <line x1="110" y1="344" x2="110" y2="360" stroke="#12171E" stroke-width="1.5" />
+    <line x1="490" y1="344" x2="490" y2="360" stroke="#12171E" stroke-width="1.5" />
+    <!-- markers -->
+    <line x1="68" y1="240" x2="122" y2="240" stroke="#12171E" stroke-width="1.5" />
+    <line x1="405" y1="105" x2="535" y2="70" stroke="#12171E" stroke-width="1.5" />
+    <line x1="436" y1="290" x2="535" y2="290" stroke="#12171E" stroke-width="1.5" />
+    <g font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#FFFFFF">
+      <circle cx="46" cy="240" r="22" fill="#9A3B26" /><text x="46" y="247">01</text>
+      <circle cx="557" cy="66" r="22" fill="#9A3B26" /><text x="557" y="73">02</text>
+      <circle cx="557" cy="290" r="22" fill="#9A3B26" /><text x="557" y="297">03</text>
+    </g>
+  </svg>
+  <figcaption class="md:col-span-5">
+    <p class="font-en text-xs font-semibold tracking-[.2em]">SECTION / ONE COMPANY</p>
+    <ol class="mt-5 border-t border-ink">
+      {businesses.items.map((b) => (
+        <li class="flex items-baseline gap-4 py-4 border-b border-ink/20">
+          <span class="font-en font-semibold text-accent">{b.no}</span>
+          <span><span class="font-serif font-semibold text-lg">{b.id === 'panel' ? '外装・内装 断熱パネル' : b.title}</span><span class="block text-sm">{b.id === 'panel' ? '外壁から内装まで' : b.id === 'roof' ? '屋根の外皮' : '空間を彩る住設'}</span></span>
+        </li>
+      ))}
+    </ol>
+  </figcaption>
+</figure>

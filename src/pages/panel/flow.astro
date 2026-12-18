@@ -1,29 +1,38 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/PageHero.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import CTASection from '../../components/CTASection.astro';
 import Img from '../../components/Img.astro';
-import PendingBadge from '../../components/PendingBadge.astro';
 import { flow } from '../../lib/content';
 ---
-<BaseLayout title="施工までの流れ" crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: '施工までの流れ' }]}>
-  <PageHero title="施工までの流れ" lead="提案から製作、施工まで一貫して対応します。" />
-  <section class="section"><div class="wrap">
-    <ol class="grid gap-4 md:grid-cols-5">
+<BaseLayout title="施工までの流れ">
+  <PageHeader en="FLOW / ENGINEERING" title="施工までの流れ" image="images/ref/robot-site-2.jpg" lead="提案から製作、施工まで。ひとつの窓口で一貫して管理します。"
+    crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: '施工までの流れ' }]} />
+  <section class="sec"><div class="wrap">
+    <p class="label"><span class="num">01</span><span class="bar"></span>STEPS</p>
+    <h2 class="h2">ご相談から施工まで</h2>
+    <ol class="mt-12 grid gap-8 md:grid-cols-5">
       {flow.steps.map((s, i) => (
-        <li class="card"><p class="text-3xl font-extrabold">{i + 1}</p><p class="text-xl font-extrabold">{s.title}</p><p class="mt-1">{s.body}</p></li>
+        <li class="border-t border-ink pt-4">
+          <p class="font-en font-semibold text-accent">{String(i + 1).padStart(2, '0')}</p>
+          <h3 class="text-xl mt-2">{s.title}</h3>
+          <p class="mt-2 text-sm">{s.body}</p>
+        </li>
       ))}
     </ol>
   </div></section>
-  <section class="section bg-tint"><div class="wrap">
-    <h2 class="h2">施工支援設備</h2>
-    <div class="grid gap-6 md:grid-cols-2">
+  <section class="sec on-dark"><div class="wrap">
+    <p class="label"><span class="num">02</span><span class="bar"></span>EQUIPMENT</p>
+    <h2 class="h2">施工を支える設備</h2>
+    <div class="mt-12 grid gap-12 md:grid-cols-2">
       {flow.equipment.map((e) => (
-        <article class="card">
-          <Img src={e.image} alt={`${e.name} 仮画像`} class="w-full h-auto mb-3" />
-          <h3 class="text-2xl font-extrabold">{e.name}</h3>
-          <p>{e.body}</p>
-          <table class="tbl mt-3"><tbody><tr><th scope="row">型式</th><td>{e.models.join(' / ')}{e.specsPending && <PendingBadge />}</td></tr></tbody></table>
+        <article>
+          <div class="photo aspect-[16/10]"><Img src={e.image} alt={e.name} class="w-full h-full" /></div>
+          <h3 class="font-en font-bold text-2xl mt-5 pt-4 border-t border-white">{e.name}</h3>
+          <p class="mt-2">{e.body}</p>
+          <dl class="mt-4 border-t border-white/35">
+            <div class="flex gap-6 py-3 border-b border-white/35"><dt class="font-bold">型式</dt><dd class="font-en">{e.models.join(' / ')}</dd></div>
+          </dl>
         </article>
       ))}
     </div>

@@ -1,9 +1,0 @@
----
-interface Props { name: string; class?: string }
-const { name, class: cls = 'w-12 h-12' } = Astro.props;
----
-<svg class={cls} viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square" aria-hidden="true">
-  {name === 'panel' && (<><rect x="6" y="8" width="36" height="32" /><path d="M6 19h36M6 30h36M18 8v32" /></>)}
-  {name === 'roof' && (<><path d="M4 24 24 8l20 16" /><path d="M10 22v18h28V22M18 40V28h12v12" /></>)}
-  {name === 'miele' && (<><rect x="8" y="6" width="32" height="36" /><circle cx="24" cy="26" r="9" /><path d="M13 12h8" /></>)}
-</svg>

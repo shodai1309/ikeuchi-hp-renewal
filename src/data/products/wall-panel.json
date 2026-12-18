@@ -3,7 +3,7 @@
   "name": "WALL PANEL",
   "kind": "interior",
   "summary": "高断熱の内装壁パネル。",
-  "image": "images/placeholders/panel.svg",
+  "image": "images/ref/panel-interior-2.jpg",
   "features": [
     "高断熱",
     "高気密"
@@ -23,5 +23,6 @@
     "note": "受注生産"
   },
   "pdf": null,
-  "pending": true
+  "pending": true,
+  "description": "高断熱・高気密を実現する内装用の壁パネル。省エネで快適な室内環境をつくります。"
 }

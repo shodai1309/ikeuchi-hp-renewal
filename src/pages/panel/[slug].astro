@@ -3,10 +3,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProductDetail from '../../components/ProductDetail.astro';
 import { getProducts } from '../../lib/content';
 export function getStaticPaths() {
-  return getProducts().filter((p) => p.id !== 'wguard').map((p) => ({ params: { slug: p.id }, props: { product: p } }));
+  return getProducts().filter((p) => p.id !== 'wguard' && p.id !== 'flow').map((p) => ({ params: { slug: p.id }, props: { product: p } }));
 }
 const { product } = Astro.props;
 ---
-<BaseLayout title={product.name} description={product.summary} crumbs={[{ label: '断熱パネル', href: 'panel/' }, { label: product.name }]}>
+<BaseLayout title={product.name} description={product.summary}>
   <ProductDetail product={product} />
 </BaseLayout>

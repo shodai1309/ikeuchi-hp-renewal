@@ -2,11 +2,15 @@
 interface Props { items: { q: string; a: string }[] }
 const { items } = Astro.props;
 ---
-<div class="space-y-3">
-  {items.map((f) => (
-    <details class="card">
-      <summary class="cursor-pointer font-extrabold">Q. {f.q}</summary>
-      <p class="mt-2">A. {f.a}</p>
+<div class="border-t border-ink">
+  {items.map((f, i) => (
+    <details class="border-b border-ink/20 group">
+      <summary class="flex items-baseline gap-5 py-6">
+        <span class="font-en font-semibold text-accent">Q{String(i + 1).padStart(2, '0')}</span>
+        <span class="font-serif font-semibold text-lg flex-1">{f.q}</span>
+        <span aria-hidden="true" class="font-en text-xl group-open:rotate-45 transition-transform">+</span>
+      </summary>
+      <p class="pb-6 pl-12 md:pl-14 max-w-3xl">{f.a}</p>
     </details>
   ))}
 </div>

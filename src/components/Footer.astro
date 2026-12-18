@@ -3,23 +3,32 @@ import { site, navigation, company } from '../lib/content';
 import { withBase } from '../lib/url';
 const hq = company.offices[0];
 ---
-<footer class="on-navy">
-  <div class="wrap py-10 grid gap-8 md:grid-cols-4">
-    <div>
-      <p class="text-xl font-extrabold">{company.name}</p>
-      <p class="mt-2">〒{hq.zip}<br />{hq.address}<br />TEL <a href={`tel:${hq.tel}`}>{hq.tel}</a></p>
+<footer class="on-dark">
+  <div class="wrap py-16 md:py-24 grid gap-12 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <p class="font-serif font-bold text-2xl tracking-tight">{site.logoText}</p>
+      <p class="font-en text-[.7rem] font-semibold tracking-[.3em] mt-2">{site.est}</p>
+      <p class="mt-6 text-sm">
+        {hq.name}<br />
+        〒{hq.zip} {hq.address}<br />
+        TEL {hq.tel}
+      </p>
     </div>
-    {navigation.footer.map((g) => (
-      <div>
-        <p class="font-extrabold mb-2 border-b border-white pb-1">{g.title}</p>
-        <ul class="space-y-1">{g.links.map((l) => <li><a href={withBase(l.href)}>{l.label}</a></li>)}</ul>
-      </div>
-    ))}
+    <div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+      {navigation.footer.map((g) => (
+        <div>
+          <p class="text-sm font-bold pb-3 border-b border-white/35">{g.title}</p>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            {g.links.map((l) => <li><a href={withBase(l.href)} class="hover:underline underline-offset-4">{l.label}</a></li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
   </div>
-  <div class="border-t border-white">
-    <div class="wrap py-4 flex flex-wrap justify-between gap-2 font-bold">
-      <span>{site.previewNotice}</span>
-      <span>© {company.name}</span>
+  <div class="border-t border-white/35">
+    <div class="wrap py-6 flex flex-col md:flex-row md:justify-between gap-2 text-xs">
+      <p>{site.previewNotice}</p>
+      <p class="font-en">© {site.name}</p>
     </div>
   </div>
 </footer>

@@ -1,25 +1,10 @@
 {
-  "pending": true,
-  "placeholderText": "生産体制の詳細は準備中です",
+  "_pending": "旧表現（海外メーカー協力・国内2拠点年間約35万㎡）は最新数値の確認後に差し替え。画面には事実ベースの表現のみ表示。",
+  "headline": "国内生産拠点・一貫対応",
+  "body": "福島工場（福島県双葉郡富岡町）を生産拠点に、パネルの製作から現場への納品までを一貫して対応します。",
   "statements": [
-    {
-      "id": "overseas",
-      "text": null,
-      "legacyText": "池内商店と海外メーカーが協力し、こだわりぬいて生み出した高機能パネル",
-      "pending": true
-    },
-    {
-      "id": "capacity",
-      "text": null,
-      "legacyText": "国内の2拠点で、1年間に約35万㎡の生産が可能",
-      "pending": true
-    },
-    {
-      "id": "fukushima",
-      "text": "福島工場（富岡町）",
-      "pending": false,
-      "detail": null,
-      "detailPending": true
-    }
+    { "id": "overseas", "text": null, "legacyText": "池内商店と海外メーカーが協力し、こだわりぬいて生み出した高機能パネル", "_pending": true },
+    { "id": "capacity", "text": null, "legacyText": "国内の2拠点で、1年間に約35万㎡の生産が可能", "_pending": true },
+    { "id": "fukushima", "text": "福島工場（富岡町）", "_pending": false }
   ]
 }

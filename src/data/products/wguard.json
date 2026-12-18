@@ -3,7 +3,7 @@
   "name": "Wguard",
   "kind": "interior",
   "summary": "ロックウール芯材の高断熱・高機能内装パネル。",
-  "image": "images/placeholders/panel.svg",
+  "image": "images/ref/panel-interior-1.jpg",
   "features": [
     "省エネ",
     "安心（遮音 約28dB）",
@@ -30,5 +30,6 @@
     "note": "受注生産"
   },
   "pdf": null,
-  "pending": true
+  "pending": true,
+  "description": "ロックウール芯材を用いた高断熱・高機能の内装パネル。事務所・倉庫・クリーンルーム・冷蔵庫など、温度と清潔さが求められる空間に適しています。"
 }

@@ -1,19 +1,15 @@
 ---
 import { company } from '../lib/content';
-import PendingBadge from './PendingBadge.astro';
 ---
-<dl class="grid gap-3 md:grid-cols-2">
+<dl class="border-t border-ink">
   {company.offices.map((o) => (
-    <div class="card">
-      <dt class="font-extrabold text-lg">{o.name}</dt>
-      <dd>
-        {'zip' in o && <span>〒{o.zip}<br /></span>}
-        {o.address}
-        {'addressDetailPending' in o && o.addressDetailPending && <span>　番地<PendingBadge label="要確認" /></span>}
-        {'tel' in o && o.tel && <span><br />TEL <a href={`tel:${o.tel}`}>{o.tel}</a></span>}
-        {'fax' in o && o.fax && <span>　FAX {o.fax}</span>}
+    <div class="grid md:grid-cols-12 gap-2 md:gap-8 py-6 border-b border-ink/20">
+      <dt class="md:col-span-3 font-serif font-semibold text-xl">{o.name}</dt>
+      <dd class="md:col-span-9">
+        {'zip' in o && <span>〒{o.zip}　</span>}{o.address}
+        {'tel' in o && o.tel && <span class="block">TEL <a class="underline underline-offset-4" href={`tel:${o.tel}`}>{o.tel}</a>{'fax' in o && o.fax && <span>　FAX {o.fax}</span>}</span>}
         {'telByBusiness' in o && o.telByBusiness && o.telByBusiness.map((t) => (
-          <span class="block">{t.label} TEL <a href={`tel:${t.tel}`}>{t.tel}</a></span>
+          <span class="block">{t.label}　TEL <a class="underline underline-offset-4" href={`tel:${t.tel}`}>{t.tel}</a></span>
         ))}
       </dd>
     </div>

@@ -1,16 +1,27 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/PageHero.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import ProductGrid from '../../components/ProductGrid.astro';
 import CTASection from '../../components/CTASection.astro';
-import { getProductGroups } from '../../lib/content';
-const groups = getProductGroups();
+import { withBase } from '../../lib/url';
 ---
-<BaseLayout title="断熱パネル（e-Panel）" crumbs={[{ label: '断熱パネル' }]}>
-  <PageHero title="断熱パネル e-Panel" lead="高断熱、高気密で地球にやさしい省エネ型金属断熱パネル。事務所・倉庫・クリーンルーム・冷蔵庫に最適です。" />
-  <section class="section"><div class="wrap">
-    <h2 class="h2">内装</h2><ProductGrid items={groups.interior} />
-    <h2 class="h2 mt-10">外装</h2><ProductGrid items={groups.exterior} />
+<BaseLayout title="断熱パネル（e-Panel）">
+  <PageHeader en="INSULATION PANEL / e-Panel" title="断熱パネル e-Panel" image="images/ref/panel-factory.jpg"
+    lead="高断熱、高気密で地球にやさしい省エネ型金属断熱パネル。事務所・倉庫・クリーンルーム・冷蔵庫に最適です。"
+    crumbs={[{ label: '断熱パネル' }]} />
+  <section class="sec"><div class="wrap">
+    <p class="label"><span class="num">01</span><span class="bar"></span>LINEUP</p>
+    <h2 class="h2">製品ラインナップ</h2>
+    <div class="mt-12"><ProductGrid /></div>
+  </div></section>
+  <section class="sec on-paper"><div class="wrap grid gap-6 md:grid-cols-3">
+    {[['施工までの流れ', 'panel/flow/', '提案から製作・施工まで'], ['Wguard の特長', 'panel/wguard/features/', '省エネ・安心・高効率・信頼'], ['図面・カタログ', 'downloads/', 'フォーム不要で即ダウンロード']].map(([t, h, d], i) => (
+      <a href={withBase(h)} class="block border-t border-ink pt-5 hover:border-accent">
+        <p class="font-en text-sm font-semibold text-accent">{String(i + 1).padStart(2, '0')}</p>
+        <p class="font-serif font-semibold text-xl mt-1 arrow">{t}　</p>
+        <p class="text-sm mt-1">{d}</p>
+      </a>
+    ))}
   </div></section>
   <CTASection />
 </BaseLayout>

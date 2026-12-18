@@ -1,16 +1,10 @@
 {
   "headline": "ないものは作る",
   "lead": "池内商店のもの作り、それは「ないものは作る」事を原点にしています。",
+  "image": "images/ref/roof-kawara-1.jpg",
   "sections": [
-    {
-      "title": "和瓦・洋瓦",
-      "body": "和瓦・洋瓦の仕上がり見本をご用意しています。",
-      "image": "images/placeholders/roof.svg"
-    },
-    {
-      "title": "瓦工事経歴",
-      "body": "瓦工事経歴書は実績ページと資料でご案内します。",
-      "image": "images/placeholders/works.svg"
-    }
+    { "title": "和瓦", "body": "日本の風土に根ざした和瓦。葺き替えから新築まで、確かな納まりで仕上げます。", "image": "images/ref/roof-kawara-2.jpg" },
+    { "title": "洋瓦", "body": "意匠性の高い洋瓦の仕上がり見本をご用意しています。", "image": "images/ref/roof-western.jpg" },
+    { "title": "瓦工事経歴", "body": "瓦工事経歴書は、施工実績ページと資料でご案内します。", "image": "images/ref/roof-kawara-1.jpg" }
   ]
 }

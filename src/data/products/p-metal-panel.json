@@ -3,7 +3,7 @@
   "name": "P-METAL PANEL",
   "kind": "exterior",
   "summary": "外壁用の金属パネル。",
-  "image": "images/placeholders/panel.svg",
+  "image": "images/ref/panel-core-exterior.jpg",
   "features": [
     "外壁材"
   ],
@@ -19,5 +19,6 @@
     "note": "受注生産"
   },
   "pdf": null,
-  "pending": true
+  "pending": true,
+  "description": "外壁用の金属パネル。外装に求められる強度と見た目を両立します。"
 }

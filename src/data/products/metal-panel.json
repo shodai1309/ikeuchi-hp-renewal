@@ -3,7 +3,7 @@
   "name": "METAL PANEL",
   "kind": "exterior",
   "summary": "外壁用の金属断熱パネル。",
-  "image": "images/placeholders/panel.svg",
+  "image": "images/ref/panel-exterior-wall.jpg",
   "features": [
     "外壁材",
     "高断熱"
@@ -22,5 +22,6 @@
     "note": "受注生産"
   },
   "pdf": null,
-  "pending": true
+  "pending": true,
+  "description": "建物の外壁に用いる金属断熱パネル。断熱と外装仕上げを一枚で担います。"
 }

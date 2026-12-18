@@ -19,7 +19,7 @@ import productIndex from '../data/products/index.json';
 
 export interface Product {
   id: string; name: string; kind: 'interior' | 'exterior'; summary: string; image: string;
-  features: string[]; specs: { label: string; value: string | null }[]; certifications: string[];
+  description?: string; features: string[]; specs: { label: string; value: string | null }[]; certifications: string[];
   order: { leadTime: string; note: string }; pdf: string | null; pending: boolean;
 }
 

@@ -1,30 +1,50 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/PageHero.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import OfficeList from '../../components/OfficeList.astro';
-import ProductionBlock from '../../components/ProductionBlock.astro';
-import PendingBadge from '../../components/PendingBadge.astro';
 import CTASection from '../../components/CTASection.astro';
-import { company, history } from '../../lib/content';
+import Img from '../../components/Img.astro';
+import { company, history, production } from '../../lib/content';
+const rows: [string, string][] = [
+  ['社名', company.name],
+  ['代表者', `${company.representative.title} ${company.representative.name}`],
+  [company.founded.label, company.founded.value],
+  [company.established.label, company.established.value],
+  ['資本金', company.capital],
+  ['事業内容', company.businessSummary],
+  [company.license.label, company.license.value],
+];
+const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-5 border-b border-ink/20';
 ---
-<BaseLayout title="会社概要" crumbs={[{ label: '会社概要' }]}>
-  <PageHero title="会社概要" />
-  <section class="section"><div class="wrap">
-    <table class="tbl"><tbody>
-      <tr><th scope="row">社名</th><td>{company.name}</td></tr>
-      <tr><th scope="row">代表者</th><td>{company.representative.title} {company.representative.name}</td></tr>
-      <tr><th scope="row">{company.founded.label}</th><td>{company.founded.value}</td></tr>
-      <tr><th scope="row">{company.established.label}</th><td>{company.established.value}</td></tr>
-      <tr><th scope="row">資本金</th><td>{company.capital}</td></tr>
-      <tr><th scope="row">事業内容</th><td>{company.businessSummary}</td></tr>
-      <tr><th scope="row">{company.license.label}</th><td>{company.license.value}{company.license.pending && <PendingBadge label={company.license.pendingLabel} />}</td></tr>
-    </tbody></table>
-    <h2 class="h2 mt-10">拠点</h2>
-    <OfficeList />
-    <h2 class="h2 mt-10">生産体制</h2>
-    <ProductionBlock />
-    <h2 class="h2 mt-10">沿革</h2>
-    <table class="tbl"><tbody>{history.items.map((h) => <tr><th scope="row">{h.year}</th><td>{h.text}</td></tr>)}</tbody></table>
+<BaseLayout title="会社概要">
+  <PageHeader en="COMPANY" title="会社概要" image="images/ref/panel-factory.jpg" lead="明治28年6月創業。屋根・瓦から断熱パネル、住設まで。"
+    crumbs={[{ label: '会社概要' }]} />
+  <section class="sec"><div class="wrap">
+    <p class="label"><span class="num">01</span><span class="bar"></span>OUTLINE</p>
+    <h2 class="h2">会社情報</h2>
+    <dl class="mt-10 border-t border-ink">
+      {rows.map(([k, v]) => <div class={row}><dt class="md:col-span-3 font-bold">{k}</dt><dd class="md:col-span-9">{v}</dd></div>)}
+    </dl>
+  </div></section>
+  <section class="sec on-paper"><div class="wrap">
+    <p class="label"><span class="num">02</span><span class="bar"></span>OFFICES</p>
+    <h2 class="h2">拠点</h2>
+    <div class="mt-10"><OfficeList /></div>
+  </div></section>
+  <section class="sec"><div class="wrap grid gap-10 md:grid-cols-12 md:items-center">
+    <div class="md:col-span-6">
+      <p class="label"><span class="num">03</span><span class="bar"></span>PRODUCTION</p>
+      <h2 class="h2">{production.headline}</h2>
+      <p class="lead">{production.body}</p>
+    </div>
+    <div class="photo md:col-span-6 aspect-[16/10]"><Img src="images/ref/panel-factory.jpg" alt="パネル生産" class="w-full h-full" /></div>
+  </div></section>
+  <section class="sec on-paper"><div class="wrap">
+    <p class="label"><span class="num">04</span><span class="bar"></span>HISTORY</p>
+    <h2 class="h2">沿革</h2>
+    <dl class="mt-10 border-t border-ink">
+      {history.items.map((h) => <div class={row}><dt class="md:col-span-3 font-serif font-semibold text-lg">{h.year}</dt><dd class="md:col-span-9">{h.text}</dd></div>)}
+    </dl>
   </div></section>
   <CTASection />
 </BaseLayout>

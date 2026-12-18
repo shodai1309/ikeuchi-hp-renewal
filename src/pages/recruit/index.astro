@@ -1,36 +1,57 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/PageHero.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import Faq from '../../components/Faq.astro';
-import Img from '../../components/Img.astro';
-import PendingBadge from '../../components/PendingBadge.astro';
 import { recruit } from '../../lib/content';
 import { withBase } from '../../lib/url';
+const row = 'grid md:grid-cols-12 gap-1 md:gap-8 py-4 border-b border-ink/20';
 ---
-<BaseLayout title="採用情報" crumbs={[{ label: '採用情報' }]}>
-  <PageHero title={recruit.hero.title} lead={recruit.hero.lead} />
-  <section class="section"><div class="wrap">
-    <Img src={recruit.hero.image} alt="採用 仮画像" class="w-full h-auto max-w-3xl border-2 border-navy" />
-    <h2 class="h2 mt-10">{recruit.message.title}{recruit.message.pending && <PendingBadge label="原稿待ち" />}</h2>
-    <p>{recruit.message.body}</p>
-
-    <h2 class="h2 mt-10">池内商店で働く魅力</h2>
-    <ul class="grid-auto">{recruit.attractions.map((a) => <li class="card"><p class="text-xl font-extrabold">{a.title}</p><p>{a.body}</p></li>)}</ul>
-
-    <h2 class="h2 mt-10">仕事紹介<PendingBadge label="職種要確認" /></h2>
-    <ul class="grid-auto">{recruit.jobs.map((j) => <li class="card font-extrabold">{j.title}</li>)}</ul>
-
-    <h2 class="h2 mt-10">数字で見る池内商店</h2>
-    <ul class="grid-auto">{recruit.numbers.map((n) => (
-      <li class="card"><p class="font-bold">{n.label}</p><p class="text-2xl font-extrabold">{n.value ?? <PendingBadge />}</p></li>
-    ))}</ul>
-
-    <h2 class="h2 mt-10">募集要項<PendingBadge label="内容要提供" /></h2>
-    <table class="tbl"><tbody>{recruit.requirements.map((r) => <tr><th scope="row">{r.label}</th><td>{r.value ?? <PendingBadge />}</td></tr>)}</tbody></table>
-
-    <h2 class="h2 mt-10">採用FAQ</h2>
+<BaseLayout title="採用情報">
+  <PageHeader en="RECRUIT" title={recruit.hero.title} image={recruit.hero.image} lead={recruit.hero.lead} crumbs={[{ label: '採用情報' }]} />
+  <section class="sec"><div class="wrap grid gap-10 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <p class="label"><span class="num">01</span><span class="bar"></span>MESSAGE</p>
+      <h2 class="h2">{recruit.message.title}</h2>
+    </div>
+    <div class="md:col-span-7">
+      <p>{recruit.message.body}</p>
+      <p class="mt-6 font-serif font-semibold text-lg">{recruit.message.name}</p>
+    </div>
+  </div></section>
+  <section class="sec on-paper"><div class="wrap">
+    <p class="label"><span class="num">02</span><span class="bar"></span>ATTRACTION</p>
+    <h2 class="h2">池内商店で働く魅力</h2>
+    <ul class="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+      {recruit.attractions.map((a, i) => (
+        <li class="border-t border-ink pt-4"><p class="font-en font-semibold text-accent">{String(i + 1).padStart(2, '0')}</p><h3 class="text-xl mt-1">{a.title}</h3><p class="text-sm mt-2">{a.body}</p></li>
+      ))}
+    </ul>
+  </div></section>
+  <section class="sec"><div class="wrap">
+    <p class="label"><span class="num">03</span><span class="bar"></span>JOBS</p>
+    <h2 class="h2">仕事紹介</h2>
+    <dl class="mt-10 border-t border-ink">
+      {recruit.jobs.map((j) => <div class={row}><dt class="md:col-span-3 font-serif font-semibold text-lg">{j.title}</dt><dd class="md:col-span-9">{j.body}</dd></div>)}
+    </dl>
+  </div></section>
+  <section class="sec on-dark"><div class="wrap">
+    <p class="label"><span class="num">04</span><span class="bar"></span>NUMBERS</p>
+    <h2 class="h2">数字で見る池内商店</h2>
+    <ul class="mt-10 grid gap-8 md:grid-cols-3">
+      {recruit.numbers.filter((n) => n.value).map((n) => <li class="border-t border-white pt-4"><p class="text-sm">{n.label}</p><p class="font-serif font-semibold text-4xl mt-1">{n.value}</p></li>)}
+    </ul>
+  </div></section>
+  <section class="sec"><div class="wrap">
+    <p class="label"><span class="num">05</span><span class="bar"></span>REQUIREMENTS</p>
+    <h2 class="h2">募集要項</h2>
+    <dl class="mt-10 border-t border-ink">
+      {recruit.requirements.filter((r) => r.value).map((r) => <div class={row}><dt class="md:col-span-3 font-bold">{r.label}</dt><dd class="md:col-span-9">{r.value}</dd></div>)}
+    </dl>
+  </div></section>
+  <section class="sec on-paper"><div class="wrap max-w-4xl">
+    <p class="label"><span class="num">06</span><span class="bar"></span>FAQ</p>
+    <h2 class="h2 mb-10">採用FAQ</h2>
     <Faq items={recruit.faq} />
-
-    <p class="mt-10 text-center"><a class="btn btn-primary" href={withBase('contact/')}>エントリー（お問い合わせへ）</a></p>
+    <a href={withBase('contact/')} class="btn arrow mt-12">エントリー・お問い合わせ</a>
   </div></section>
 </BaseLayout>

@@ -1,15 +1,18 @@
 {
   "hero": {
-    "eyebrow": "e-Panel / Wguard",
-    "copy": "パネル工法革命",
-    "copyPending": true,
-    "lead": "高断熱・高気密の金属断熱パネルと、ロボット施工。",
-    "image": "images/placeholders/hero.svg",
+    "eyebrow": "EST. 1895 — HIMEJI / TOKYO / NISHINOMIYA",
+    "copy": ["明治28年創業。", "建物の外皮から、", "空間の価値まで。"],
+    "lead": "高断熱・高気密の金属断熱パネル e-Panel / Wガード。提案から製作、ロボット施工まで、池内商店が一貫して担います。",
+    "image": "images/ref/hero-exterior.jpg",
     "cta": [
       { "label": "製品を見る", "href": "panel/" },
       { "label": "図面・カタログDL", "href": "downloads/" }
     ]
   },
-  "recruitLead": "明治28年創業。ものづくりの現場で働く仲間を募集します。",
-  "roofLead": "ないものは作る。池内商店の原点です。"
+  "panelLead": "事務所・倉庫・クリーンルーム・冷蔵庫に。ロックウール芯材の高断熱パネルを、内装から外装・屋根まで取りそろえます。",
+  "engineering": {
+    "headline": "現場を変える、ロボット施工。",
+    "lead": "K's ROBOT とバキュームリフトで、重量のあるパネルを少人数で安全・高効率に施工。提案から施工まで、ひとつの窓口で管理します。"
+  },
+  "recruitLead": "明治28年創業。屋根・瓦から最先端のパネル工法まで、ものづくりの現場で働く仲間を迎えます。"
 }

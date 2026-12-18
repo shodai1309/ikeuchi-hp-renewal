@@ -2,11 +2,10 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import Breadcrumb from '../components/Breadcrumb.astro';
 import { site } from '../lib/content';
 import { withBase } from '../lib/url';
-interface Props { title?: string; description?: string; crumbs?: { label: string; href?: string }[] }
-const { title, description = site.description, crumbs = [] } = Astro.props;
+interface Props { title?: string; description?: string }
+const { title, description = site.description } = Astro.props;
 const fullTitle = title ? `${title} | ${site.name}` : `${site.name}｜${site.tagline}`;
 ---
 <!doctype html>
@@ -18,11 +17,13 @@ const fullTitle = title ? `${title} | ${site.name}` : `${site.name}｜${site.tag
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href={withBase('favicon.svg')} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-2">本文へ移動</a>
     <Header />
-    <Breadcrumb crumbs={crumbs} />
     <main id="main"><slot /></main>
     <Footer />
   </body>

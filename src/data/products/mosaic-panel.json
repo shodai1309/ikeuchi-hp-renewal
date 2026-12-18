@@ -3,7 +3,7 @@
   "name": "MOSAIC PANEL",
   "kind": "exterior",
   "summary": "意匠性のある外壁パネル。",
-  "image": "images/placeholders/panel.svg",
+  "image": "images/ref/hero-exterior-2.jpg",
   "features": [
     "外壁材",
     "意匠性"
@@ -20,5 +20,6 @@
     "note": "受注生産"
   },
   "pdf": null,
-  "pending": true
+  "pending": true,
+  "description": "意匠性に配慮した外壁用パネル。建物の表情をつくる外装材です。"
 }

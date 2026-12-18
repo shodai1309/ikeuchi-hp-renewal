@@ -1,23 +1,22 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/PageHero.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import CTASection from '../../components/CTASection.astro';
 import { downloads } from '../../lib/content';
 import { withBase } from '../../lib/url';
 ---
-<BaseLayout title="図面・カタログDL" crumbs={[{ label: '図面・カタログDL' }]}>
-  <PageHero title="図面・カタログDL" lead={downloads.note} />
-  <section class="section"><div class="wrap">
-    <ul class="space-y-3">
-      {downloads.items.map((d) => (
-        <li class="card flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <p class="text-lg font-extrabold">{d.title}</p>
-            <p>{d.format}{d.size ? `／${d.size}` : ''}{d.updated ? `／更新 ${d.updated}` : ''}</p>
-          </div>
+<BaseLayout title="図面・カタログ">
+  <PageHeader en="DOWNLOADS" title="図面・カタログ" lead={downloads.note} crumbs={[{ label: '図面・カタログ' }]} />
+  <section class="sec"><div class="wrap max-w-4xl">
+    <ul class="border-t border-ink">
+      {downloads.items.map((d, i) => (
+        <li class="flex flex-wrap items-center gap-x-6 gap-y-2 py-5 border-b border-ink/20">
+          <span class="font-en font-semibold text-accent">{String(i + 1).padStart(2, '0')}</span>
+          <span class="font-serif font-semibold text-lg flex-1 min-w-[12rem]">{d.title}</span>
+          <span class="font-en text-xs font-semibold tracking-[.15em]">{d.format}{d.size ? ` / ${d.size}` : ''}</span>
           {d.ready && d.file
-            ? <a class="btn btn-primary" href={withBase(d.file)} download>ダウンロード</a>
-            : <span class="btn btn-outline" aria-disabled="true">準備中</span>}
+            ? <a class="btn !py-2 arrow" href={withBase(d.file)} download>ダウンロード</a>
+            : <span class="border border-ink px-4 py-2 text-sm font-bold">準備中</span>}
         </li>
       ))}
     </ul>

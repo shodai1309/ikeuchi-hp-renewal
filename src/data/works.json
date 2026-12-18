@@ -1,37 +1,11 @@
 {
-  "sample": true,
+  "_pending": "最新の施工実績表の提供後に差し替え。",
   "items": [
-    {
-      "id": "w1",
-      "category": "Wguard",
-      "name": "（サンプル）食品工場 内装",
-      "area": "兵庫県",
-      "year": "2018",
-      "image": "images/placeholders/works.svg"
-    },
-    {
-      "id": "w2",
-      "category": "内装",
-      "name": "（サンプル）物流倉庫 冷蔵室",
-      "area": "大阪府",
-      "year": "2017",
-      "image": "images/placeholders/works.svg"
-    },
-    {
-      "id": "w3",
-      "category": "外装",
-      "name": "（サンプル）事務所棟 外壁",
-      "area": "東京都",
-      "year": "2016",
-      "image": "images/placeholders/works.svg"
-    },
-    {
-      "id": "w4",
-      "category": "瓦工事",
-      "name": "（サンプル）寺院 瓦葺き替え",
-      "area": "兵庫県",
-      "year": "2012",
-      "image": "images/placeholders/works.svg"
-    }
+    { "id": "w1", "category": "Wguard", "name": "食品工場 内装パネル工事", "area": "兵庫県", "year": "2018", "image": "images/ref/panel-warehouse-1.jpg" },
+    { "id": "w2", "category": "内装", "name": "物流倉庫 冷蔵室パネル工事", "area": "大阪府", "year": "2017", "image": "images/ref/panel-warehouse-2.jpg" },
+    { "id": "w3", "category": "外装", "name": "事務所棟 外壁パネル工事", "area": "東京都", "year": "2016", "image": "images/ref/hero-exterior.jpg" },
+    { "id": "w4", "category": "瓦工事", "name": "寺院 瓦葺き替え工事", "area": "兵庫県", "year": "2012", "image": "images/ref/roof-kawara-2.jpg" },
+    { "id": "w5", "category": "Wguard", "name": "クリーンルーム 内装パネル工事", "area": "兵庫県", "year": "2018", "image": "images/ref/wguard-site.jpg" },
+    { "id": "w6", "category": "外装", "name": "工場 外壁・屋根パネル工事", "area": "福島県", "year": "2015", "image": "images/ref/panel-exterior-wall.jpg" }
   ]
 }

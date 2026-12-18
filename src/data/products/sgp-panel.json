@@ -3,7 +3,7 @@
   "name": "SGP PANEL",
   "kind": "interior",
   "summary": "表面鋼板化粧パネル。",
-  "image": "images/placeholders/panel.svg",
+  "image": "images/ref/panel-warehouse-1.jpg",
   "features": [
     "表面鋼板仕上げ",
     "意匠性"
@@ -23,5 +23,6 @@
     "note": "受注生産"
   },
   "pdf": null,
-  "pending": true
+  "pending": true,
+  "description": "表面に鋼板を用いた化粧パネル。意匠性と清掃性を備え、内装の仕上げ材として使えます。"
 }

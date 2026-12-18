@@ -20,7 +20,8 @@
       "zip": "670-0972",
       "address": "兵庫県姫路市手柄1-25",
       "tel": "079-223-0037",
-      "fax": "079-224-0703"
+      "fax": "079-224-0703",
+      "role": "本社・営業"
     },
     {
       "id": "tokyo",
@@ -49,14 +50,13 @@
       "id": "fukushima",
       "name": "福島工場",
       "address": "福島県双葉郡富岡町",
-      "addressDetailPending": true
+      "_pending": "番地・連絡先は確認後に追記"
     }
   ],
   "license": {
     "label": "建設業許可",
     "value": "兵庫県知事 許可（般-26）第453165号",
-    "pending": true,
-    "pendingLabel": "更新状況 要確認"
+    "_pending": "更新状況を確認"
   },
   "businessSummary": "断熱パネル（e-Panel）／屋根・瓦・板金／ミーレ家電の販売"
 }
