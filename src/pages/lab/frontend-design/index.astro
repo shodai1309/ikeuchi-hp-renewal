@@ -1,0 +1,152 @@
+---
+import { businesses, company, contact, flow, getProductGroups, home, site } from '../../../lib/content';
+import { withBase } from '../../../lib/url';
+import '../../../styles/lab-frontend-design.css';
+
+const { fire, insulation } = getProductGroups();
+const panelOffice = contact.routes.find((route) => route.label.includes('パネル'))!;
+const kantoOffice = contact.routes.find((route) => route.label === '関東エリア')!;
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{`${company.name} | ${site.tagline}（デザイン試作）`}</title>
+  </head>
+  <body>
+    <header class="lab-mast lab-width">
+      <a class="lab-name" href={withBase('lab/frontend-design/')}>
+        <span class="lab-mark" aria-hidden="true"></span>
+        {site.logoText}
+      </a>
+      <nav aria-label="ページ内の案内">
+        <a href="#production">製造と施工</a>
+        <a href="#products">製品情報</a>
+        <a href="#company">会社情報</a>
+      </nav>
+      <a href="#contact" class="lab-action">お問い合わせ</a>
+    </header>
+
+    <main>
+      <section class="lab-intro">
+        <div class="lab-copy">
+          <h1>{home.hero.copy.map((line) => <span>{line}</span>)}</h1>
+          <p>
+            <span>耐火パネル「Wguard」と</span><span>断熱パネル「e-Panel」。</span><br />
+            施工図の作成、福島工場での材料の製造から<br />
+            現場での施工完了まで一括して管理します。
+          </p>
+          <div class="lab-choices">
+            <a class="lab-action" href="#products">製品を比較する</a>
+            <a class="lab-action lab-outline" href={withBase('downloads/')}>
+              <span class="lab-page" aria-hidden="true"></span>図面・カタログ
+            </a>
+          </div>
+        </div>
+        <div class="lab-panels">
+          <img src={withBase('images/ref/panel-interior-wide.jpg')} width="2200" height="1650"
+            alt="倉庫の奥へと続く梁と、柱の間に施工されたパネル壁" fetchpriority="high" />
+        </div>
+      </section>
+
+      <section id="production" class="lab-band">
+        <div class="lab-width lab-space">
+          <div class="lab-work">
+            <div class="lab-story">
+              <h2>施工図から始まる壁づくり</h2>
+              <p>パネル同士をどうつなぎ、床や上部の躯体にどう固定するか。池内商店が施工図を作成し、承認いただいた図面に沿って福島工場でパネルを製作します。</p>
+              <p>現場では、耐火パネル「Wguard」専用の建込ロボット<span>「e-robot」</span>が大型のパネルを持ち上げ、壁面に沿って立て込みます。</p>
+              <a class="lab-link" href={withBase('panel/flow/')}>施工工程と使用機械を見る</a>
+            </div>
+            <div class="lab-photos">
+              <figure>
+                <img src={withBase(businesses.production.src)} alt={businesses.production.alt}
+                  loading="lazy" width="2200" height="1650" />
+                <figcaption>福島工場の生産ライン</figcaption>
+              </figure>
+              <figure>
+                <img src={withBase(flow.robot.side.src)} alt="大型のWguardを持ち上げるe-robot"
+                  loading="lazy" width="1080" height="1920" />
+                <figcaption>e-robotによる建込</figcaption>
+              </figure>
+            </div>
+          </div>
+          <ol class="lab-steps" aria-label="提案から施工までの流れ">
+            {flow.steps.map((step) => <li>{step.title}</li>)}
+          </ol>
+        </div>
+      </section>
+
+      <section id="products" class="lab-width lab-space">
+        <div class="lab-title">
+          <h2>耐火パネルと断熱パネル</h2>
+          <a class="lab-link" href={withBase('panel/')}>製品一覧を見る</a>
+        </div>
+        <article class="lab-product">
+          <div>
+            <h3>耐火パネル {fire.name}</h3>
+            <p>{fire.summary}物流倉庫や工場で、火災時の延焼を防ぎます。</p>
+            <dl class="lab-specs">
+              {fire.specs.slice(0, 2).map((spec) => (
+                <div><dt>{spec.label}</dt><dd>{spec.value}</dd></div>
+              ))}
+            </dl>
+            <a class="lab-link" href={withBase('panel/wguard/')}>Wguard の仕様と認定を見る</a>
+          </div>
+          <a href={withBase('images/wguard-perspective.svg')}>
+            <figure>
+              <img src={withBase('images/wguard-perspective.svg')} width="1200" height="880" loading="lazy"
+                alt="鋼板で芯材を挟むWguardの断面、上下の固定金物とパネルの接合部" />
+              <figcaption><span class="lab-link">Wguard の納まり図を開く</span>（一般仕様のイメージ図）</figcaption>
+            </figure>
+          </a>
+        </article>
+        <article class="lab-product">
+          <div>
+            <h3>断熱パネル e-Panel</h3>
+            <p>低温倉庫や食品工場など、室内の温度管理が必要な建物に使います。内装用のパネルは、製品ごとに芯材が異なります。</p>
+            <dl class="lab-specs lab-cores" aria-label="内装用の製品と芯材">
+              {insulation.interior.map((product) => (
+                <div>
+                  <dt><a class="lab-link" href={withBase(`panel/${product.id}/`)}>{product.name}</a></dt>
+                  <dd>{product.specs[0].value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <img class="lab-room" src={withBase(insulation.interior[0].image)} width="2200" height="1650"
+            loading="lazy" alt="白いパネルで仕上げた室内の壁面" />
+        </article>
+      </section>
+
+      <div class="lab-band">
+        <div class="lab-width lab-space lab-offices">
+          <section id="company">
+            <h2>{company.name}</h2>
+            <dl>
+              {company.offices.map((office) => (
+                <div><dt>{office.name}</dt><dd>{office.address}</dd></div>
+              ))}
+            </dl>
+            <a class="lab-link" href={withBase('company/')}>会社概要を見る</a>
+          </section>
+          <section id="contact">
+            <h2>パネルのお問い合わせ</h2>
+            <address>
+              {[panelOffice, kantoOffice].map((office) => (
+                <div>
+                  <span>{office === kantoOffice && '関東エリア　'}{office.office}</span>
+                  <a href={`tel:${office.tel.replaceAll('-', '')}`}>{office.tel}</a>
+                </div>
+              ))}
+            </address>
+            <a class="lab-link" href={withBase('contact/')}>お問い合わせ窓口一覧</a>
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
